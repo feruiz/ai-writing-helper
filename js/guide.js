@@ -168,7 +168,7 @@ export function buildGuide(state, lang = guideLanguage(state), { checker = "" } 
   add(`- ${option(FINISH.emoji, state.emoji).guide}`);
   const readability = READABILITY[state.axes.technicality];
   if (readability) add(`- ${readability.words}${!limit || limit > readability.average ? ` Sentences average ${readability.average} words or fewer.` : ""}`);
-  add(`- ${state.axes.style >= 4 ? "Vary sentence length a lot: short sentences against long ones." : "Vary sentence length: a text where every sentence is the same length reads flat."}`);
+  add(`- ${state.axes.style >= 4 ? "Vary sentence length a lot, with no fragments for effect: a short sentence still carries a fact." : "Vary sentence length: a text where every sentence is the same length reads flat."}`);
   add(`- ${w.formality(state.axes.formality)}`);
   if (state.axes.certainty <= 2) add(`- ${w.hedge}`);
   if (state.axes.certainty >= 4) add(`- ${w.noHedge}`);

@@ -11,12 +11,17 @@ export const LIMITS = { about: 300, reader: 200, beliefs: 500, opening: 200, clo
 export const ABOUT_FIELDS = Object.keys(LIMITS);
 // How many items a list takes into the guide, and how long each may be.
 export const MAX = { beliefs: 4, never: 6, pairs: 8, situations: 6 };
-const LINE = 120;
+export const LINE = 120;
 
 export const linesOf = (text, max, length = LINE) =>
   String(text ?? "").split("\n").map((l) => l.replace(/\s+/g, " ").trim().slice(0, length)).filter(Boolean).slice(0, max);
 
 export const beliefsOf = (text) => linesOf(text, MAX.beliefs);
+// What a list field loses on the way to the guide: lines past the limit and lines cut short, so the page can say so.
+export const leftOut = (text, max, length = LINE) => {
+  const lines = String(text ?? "").split("\n").map((l) => l.replace(/\s+/g, " ").trim()).filter(Boolean);
+  return { dropped: Math.max(0, lines.length - max), cut: lines.slice(0, max).filter((l) => l.length > length).length };
+};
 // "we never ..." is the field's label, so a line may repeat it: "never X" and "X" are the same.
 export const neverOf = (text) => linesOf(text, MAX.never).map((l) => l.replace(/^(?:we\s+)?never\s+/i, "")).filter(Boolean);
 

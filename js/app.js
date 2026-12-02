@@ -3,7 +3,7 @@ import { composeText, effectiveLevels, effectiveAddress } from "./compose.js";
 import { measure, findForbidden } from "./meter.js";
 import { buildGuide, guideLanguage, warnings, defaultEssence } from "./guide.js";
 import { LANGUAGES, SOURCES, situationName, situationTag, guessLang, oneLine } from "./examples.js";
-import { ABOUT_FIELDS, MAX, MAX_SHIFT, ignoredPairs, newSituationId } from "./fields.js";
+import { ABOUT_FIELDS, LINE, MAX, MAX_SHIFT, ignoredPairs, leftOut, newSituationId } from "./fields.js";
 import { buildChecker, buildSkillZip, slugOf, CHECKER_FILE } from "./checker.js";
 import { clone, encode, decode, normalize, linkState } from "./state.js";
 import { readReply, changesBetween } from "./block.js";
@@ -349,6 +349,12 @@ function draw() {
     if (hint) hint.textContent = FOUNDATION[id].options.find((o) => o.id === state[id]).guide.replace("{name}", state.name.trim() || "Lumen");
   }
   $("essence").placeholder = defaultEssence(state);
+  const never = leftOut(state.never, MAX.never);
+  const lines = (n) => `${n} line${n === 1 ? "" : "s"}`;
+  $("never-note").textContent = [
+    never.dropped ? `${lines(never.dropped)} left out of the guide: it takes the first ${MAX.never}.` : "",
+    never.cut ? `${lines(never.cut)} cut at ${LINE} characters.` : "",
+  ].filter(Boolean).join(" ");
   const ignored = ignoredPairs(state.pairs);
   $("pairs-note").textContent = ignored
     ? `${ignored} line${ignored === 1 ? "" : "s"} left out of the guide. Write each as: word to use, not word to avoid.`
