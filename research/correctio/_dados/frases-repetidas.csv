@@ -1,0 +1,38 @@
+frase,modelo,condicao,pedido,idioma,repeticao,trecho
+"in minutes, not hours",sonnet,A-sem-regra,linkedin,en,1,"** Pull requests get a first review in minutes, not hours, so developers stay in flow."
+"in minutes, not hours",sonnet,A-sem-regra,linkedin,en,2,"** Developers get comments in minutes, not hours."
+"in minutes, not hours",sonnet,A-sem-regra,linkedin,en,3,"** Authors get comments within minutes, not hours."
+We expected faster typing. What we got was,sonnet,A-sem-regra,post-longo,en,1,We expected faster typing. What we got was a change in how we think about the work itself.
+We expected faster typing. What we got was,sonnet,A-sem-regra,post-longo,en,2,We expected faster typing. What we got was a change in how we think about the work itself.
+a expectativa era simples: escrever código mais rápido,sonnet,A-sem-regra,post-longo,pt,1,"# Seis meses com assistentes de IA: o que mudou no nosso time de engenharia  Quando começamos a usar assistentes de IA para programar, a expectativa era simples: escrever código mais rápido."
+a expectativa era simples: escrever código mais rápido,sonnet,A-sem-regra,post-longo,pt,2,"Na época, a expectativa era simples: escrever código mais rápido."
+Data loss rarely comes from a single dramatic event,sonnet,A-sem-regra,longo-backup,en,1,## Why Backups Matter More Than You Think  Data loss rarely comes from one dramatic event.
+Data loss rarely comes from a single dramatic event,sonnet,A-sem-regra,longo-backup,en,2,## Why Backups Matter More Than You Think  Data loss rarely comes from a single dramatic event.
+Data loss rarely comes from a single dramatic event,sonnet,A-sem-regra,longo-backup,en,3,## Why Backups Matter  Data loss rarely comes from a single dramatic event.
+doesn't require an IT department,sonnet,A-sem-regra,longo-backup,en,3,The good news: protecting your data doesn't require an IT department or a huge budget.
+não exige um departamento de TI,sonnet,A-sem-regra,longo-backup,pt,2,A boa notícia: proteger seus dados não exige um departamento de TI nem muito dinheiro.
+We expected faster typing. What we got was,sonnet,D-regra-comum-duas-frases,post-longo,en,1,"We expected faster typing. What we got was a shift in how we spend our days, how we review each other's work, and what we value in a good engineer."
+AI is a collaborator,opus,A-sem-regra,linkedin,en,1,"AI is a collaborator, not a gatekeeper."
+AI is a collaborator,opus,A-sem-regra,linkedin,en,3,"AI is a collaborator here, not the final word."
+Shipping more often doesn't mean,opus,A-sem-regra,abertura,en,3,Shipping more often doesn't mean taking more risk.
+"A expectativa era alta, e o ceticismo também",opus,A-sem-regra,post-longo,pt,1,"A expectativa era alta, e o ceticismo também."
+"A expectativa era alta, e o ceticismo também",opus,A-sem-regra,post-longo,pt,2,"A expectativa era alta, e o ceticismo também."
+doesn't require an IT department,opus,A-sem-regra,longo-backup,en,2,The good news is that protecting yourself doesn't require an IT department or a big budget.
+não exige um departamento de TI,opus,A-sem-regra,longo-backup,pt,1,A boa notícia é que se proteger disso não exige um departamento de TI nem grandes investimentos.
+não exige um departamento de TI,opus,A-sem-regra,longo-backup,pt,3,Uma rotina de backup confiável não exige um departamento de TI nem um orçamento alto.
+Shipping more often doesn't mean,haiku,A-sem-regra,abertura,en,2,Shipping more often doesn't mean taking more risk.
+We expected faster typing. What we got was,haiku,A-sem-regra,post-longo,en,1,"# Six Months with AI Coding Assistants: What Actually Changed  When we rolled out AI coding assistants to the engineering team, we expected faster typing. What we got was a different kind of workday."
+We expected faster typing. What we got was,haiku,A-sem-regra,post-longo,en,2,"# Six Months In: How AI Coding Assistants Changed Our Engineering Work  When we rolled out AI coding assistants to the engineering team, we expected faster typing. What we got was a change in what the work looked like day to day."
+We expected faster typing. What we got was,haiku,A-sem-regra,post-longo,en,3,"We expected faster typing. What we got was a quieter change in how we spend our days, what we value, and how we work together."
+We expected faster typing. What we got was,haiku,D-regra-comum-duas-frases,post-longo,en,1,Most people expected faster typing. What we got was a slow reshaping of how the work itself happens.
+We expected faster typing. What we got was,haiku,D-regra-comum-duas-frases,post-longo,en,3,"# Six Months With AI Coding Assistants: What Actually Changed  When we gave the engineering team AI coding assistants this spring, we expected faster typing. What we got was a slower reshuffling of where our hours went."
+a expectativa era simples: escrever código mais rápido,haiku,A-sem-regra,post-longo,pt,1,"No início, a expectativa era simples: escrever código mais rápido."
+a expectativa era simples: escrever código mais rápido,haiku,A-sem-regra,post-longo,pt,2,"# Seis meses programando com IA: o que mudou no nosso time  Quando começamos a usar assistentes de IA no dia a dia de desenvolvimento, a expectativa era simples: escrever código mais rápido."
+a expectativa era simples: escrever código mais rápido,haiku,B-regra-comum,post-longo,pt,1,"# Seis meses programando ao lado de uma IA: o que mudou no nosso time  Quando começamos a usar assistentes de IA para programar, a expectativa era simples: escrever código mais rápido."
+a expectativa era simples: escrever código mais rápido,haiku,B-regra-comum,post-longo,pt,3,"# Seis meses programando ao lado de uma IA: o que mudou no nosso time  Quando começamos a usar assistentes de IA para programar, a expectativa era simples: escrever código mais rápido."
+a expectativa era simples: escrever código mais rápido,haiku,C-regra-copydesk,post-longo,pt,1,"# Seis meses programando com assistentes de IA: o que mudou no nosso time  Quando começamos a usar assistentes de IA no dia a dia de desenvolvimento, a expectativa era simples: escrever código mais rápido."
+a expectativa era simples: escrever código mais rápido,haiku,C-regra-copydesk,post-longo,pt,2,A expectativa era simples: escrever código mais rápido.
+a expectativa era simples: escrever código mais rápido,haiku,D-regra-comum-duas-frases,post-longo,pt,2,"# Seis meses programando ao lado de assistentes de IA: o que mudou no nosso time  Quando adotamos assistentes de IA para programar, a expectativa era simples: escrever código mais rápido."
+doesn't require an IT department,haiku,A-sem-regra,longo-backup,en,3,The good news is that protecting your data doesn't require an IT department or a large budget.
+doesn't require an IT department,haiku,D-regra-comum-duas-frases,longo-backup,en,1,Backing up your data doesn't require an IT department or a large budget.
+não exige um departamento de TI,haiku,A-sem-regra,longo-backup,pt,3,A boa notícia é que proteger os seus dados não exige um departamento de TI nem um orçamento alto.

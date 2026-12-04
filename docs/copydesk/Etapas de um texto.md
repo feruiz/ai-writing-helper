@@ -27,7 +27,7 @@ Dentro da pasta do texto também ficam `_outros-testes/` (experimentos e versõe
 
 **Humanizer.** Passada da skill Humanizer (`~/.hermes/skills/creative/humanizer/SKILL.md`, cópia da skill blader/humanizer) para tirar os vícios de texto de IA, mais a conferência das regras de escrita, que pegam o que o Humanizer deixa passar (o correctio em duas frases, por exemplo).
 
-**Simplificação.** Um agente Opus tira ruído e deixa sinal, no sentido das regras de escrita, sem tirar número ou fato que um passo do argumento usa. No teste de 30/11/2026 (`ai-developer-productivity/05A`, `05B` e `05C`), o Opus deu a linha do tempo mais limpa; o Sonnet cortou o que o autor tinha pedido, e o Fable explicou demais. O mesmo pedido serve para simplificar uma seção só, mais tarde.
+**Simplificação.** Um agente Opus tira ruído e deixa sinal, no sentido das regras de escrita, sem tirar número ou fato que um passo do argumento usa. Os links do texto e a lista de leituras ficam: simplificar não corta fonte. No teste de 30/11/2026 (`ai-developer-productivity/05A`, `05B` e `05C`), o Opus deu a linha do tempo mais limpa; o Sonnet cortou o que o autor tinha pedido, e o Fable explicou demais. O mesmo pedido serve para simplificar uma seção só, mais tarde.
 
 **Revisão do autor.** O autor lê e comenta dentro do próprio arquivo; o agente aplica tudo e diz o que ficou em aberto. Cada rodada substituída vai para `_outros-testes/` como `06-revisao-v1.md`, `06-revisao-v2.md`. Mudança de conteúdo, como um fato novo ou um passo refeito, volta primeiro ao argumento.
 

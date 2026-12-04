@@ -9,7 +9,7 @@ O objetivo deste documento é dizer como se escreve o argumento, a primeira etap
 O documento tem duas partes:
 
 1. **Argumento.** A tese em uma ou duas frases; o limite da tese (onde ela não vale); o que o leitor deve sair pensando (sem ideias que a tese não contenha); por que isso importa para o leitor (o que ele leva para si, não só o que pensa do autor); os passos do raciocínio; a objeção mais provável do leitor, o que o autor concede e a resposta; e, se houver, a ordem sugerida das seções.
-2. **Fatos.** Inventário que dá para conferir: datas, números, nomes, cargos, decisões. Sem opinião e sem adjetivo. Cada etapa da história leva o ano. Num texto com dados, valem também as regras de `docs/Textos com dados.md`.
+2. **Fatos.** Inventário que dá para conferir: datas, números, nomes, cargos, decisões. Sem opinião e sem adjetivo. Cada etapa da história leva o ano. Todo fato que vem de fora (página, estudo, livro, dado público) leva o endereço da fonte, conferido no original, porque o texto vai pôr o link na frase que usa o fato (`docs/Regras de escrita.md`). A parte 2 termina com "Leituras": de 3 a 5 fontes para o leitor ir além, com o endereço e uma linha sobre o que há em cada uma, que viram a lista do fim do texto. Num texto com dados, valem também as regras de `docs/Textos com dados.md`.
 
 **O argumento é escrito em tópicos, sem prosa; só a tese é uma frase completa.** Cada passo é um título curto (a afirmação), seguido da prova (os fatos da parte 2), de por que esse fato prova a afirmação (o que Toulmin chama de garantia) e do que falta.
 
@@ -29,5 +29,5 @@ Regras para quem escreve o rascunho e para quem revisa o argumento:
 
 - Fato que nenhum passo do argumento usa não entra no texto.
 - A IA não inventa fato, número, nome ou data que não esteja na parte 2. Se faltar, pergunta.
-- A IA pode pesquisar online para completar os fatos, marcando a fonte, e a pessoa confirma antes de usar.
+- A IA pode pesquisar online para completar os fatos, marcando a fonte com o endereço, e a pessoa confirma antes de usar.
 - Revisar um argumento é verificar se cada parte sustenta a tese, o que desvia ou se repete, e o que falta para convencer.

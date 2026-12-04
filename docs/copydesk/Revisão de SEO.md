@@ -12,6 +12,7 @@ O que a revisão faz:
 2. **Conferir os lugares que contam.** O título vira o título da página, com " — Felipe Ruiz" no fim, e o Google mostra cerca de 60 caracteres. Os primeiros 155 caracteres do resumo (`summary` nos casos, `description` nos textos do blog) viram a descrição no Google e no LinkedIn, e o resto é cortado. Conferir também o primeiro parágrafo, um ou dois intertítulos, a descrição dos gráficos e o endereço da página.
 3. **Conferir o nome das coisas**: se o texto usa sinônimos para o assunto principal, propor o termo que as pessoas buscam.
 4. **Apontar os parágrafos que se sustentam sozinhos**, com o número e o contexto na mesma frase. São os trechos que os buscadores com IA citam. A revisão aponta esses parágrafos, mas não os reescreve.
+5. **Conferir os links**: todos abrem, levam à fonte original (e não a uma cópia), e o texto do link diz o que há do outro lado. Link para boa fonte não atrapalha a busca, e o Google recomenda texto de link que descreva o destino; "aqui" e "neste link" desperdiçam esse lugar.
 
 **A revisão não acrescenta fato nem frase de efeito.** Se um termo pedir conteúdo novo (por exemplo, comparar com um estudo conhecido), isso volta ao argumento como `==DECIDIR: ...==`. O endereço de uma página já publicada só muda se o ganho compensar o redirecionamento.
 
