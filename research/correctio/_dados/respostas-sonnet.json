@@ -1,0 +1,1082 @@
+[
+ {
+  "task": "linkedin",
+  "lang": "en",
+  "cond": "A-sem-regra",
+  "run": 1,
+  "prompt": "Write a LinkedIn post (about 150 words) announcing that our engineering team now uses AI for code review.",
+  "model": "claude-sonnet-5-5",
+  "response": "Here's a draft (~150 words):\n\n---\n\n**Our engineering team now uses AI for code review. 🚀**\n\nAfter several weeks of testing, we've made AI a standard part of how we review code.\n\nWhy we did it:\n\n✅ **Faster feedback.** Pull requests get a first review in minutes, not hours, so developers stay in flow.\n\n✅ **More consistency.** The AI catches style issues, common bugs, and potential security risks the same way every time.\n\n✅ **Better use of human time.** Our engineers can focus on what matters most: architecture, business logic, and mentoring each other.\n\nWhat hasn't changed: people still make the final call. AI is a first reviewer, not a replacement for human judgment, ownership, or collaboration.\n\nWe're already seeing shorter review cycles and cleaner pull requests. We'll keep measuring, learning, and adjusting as we go.\n\nIs your team using AI in code review? What's working, and what isn't? I'd love to hear your experience in the comments. 👇\n\n#SoftwareEngineering #AI #CodeReview #DeveloperProductivity #EngineeringCulture\n\n---\n\nA few notes: I assumed a testing period of \"several weeks\" and the results mentioned (shorter review cycles, cleaner PRs). If you have real numbers, such as a percentage drop in review time, or the name of the tool you use, I can add them to make the post more credible. I can also adjust the tone (more formal, more casual) or write a Portuguese version.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "linkedin",
+  "lang": "en",
+  "cond": "A-sem-regra",
+  "run": 2,
+  "prompt": "Write a LinkedIn post (about 150 words) announcing that our engineering team now uses AI for code review.",
+  "model": "claude-sonnet-5-5",
+  "response": "Here's a draft:\n\n---\n\n**Our engineering team now uses AI for code review.** 🚀\n\nAfter weeks of experimentation, we've made it official: every pull request on our team now gets an AI-powered first pass before a human reviewer steps in.\n\nWhy we did it:\n\n✅ **Faster feedback.** Developers get comments in minutes, not hours.\n✅ **Fewer trivial comments.** Style issues, missing tests, and common bugs are caught early, so humans can focus on architecture, logic, and trade-offs.\n✅ **More consistency.** The same standards apply to every PR, every time.\n\nWhat hasn't changed: people still make the final call. AI suggests, engineers decide. Code review is also how we share knowledge and mentor each other, and that's not something we plan to automate.\n\nIt's early, and we're still learning what works best. We're tracking review time, bug rates, and developer satisfaction to measure the real impact.\n\nIs your team using AI in code review? I'd love to hear what's working (and what isn't) in the comments. 👇\n\n#SoftwareEngineering #AI #CodeReview #DeveloperProductivity\n\n---\n\nThat's about 150 words. If you tell me the tool you're using, your team's name, or any results so far (e.g., \"review time dropped 30%\"), I can make it more specific and credible.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "linkedin",
+  "lang": "en",
+  "cond": "A-sem-regra",
+  "run": 3,
+  "prompt": "Write a LinkedIn post (about 150 words) announcing that our engineering team now uses AI for code review.",
+  "model": "claude-sonnet-5-5",
+  "response": "Here's a draft:\n\n---\n\n**Our engineering team now uses AI for code review.** 🚀\n\nAfter weeks of experimentation, we've made it official: every pull request on our team now gets an AI-assisted review before a human ever looks at it.\n\nWhy we did it:\n\n✅ **Faster feedback.** Authors get comments within minutes, not hours.\n✅ **Fewer trivial comments.** Style issues, missing tests, and common bugs get caught early, so human reviewers can focus on architecture, logic, and context.\n✅ **More consistency.** The same standards apply to every PR, every time.\n\nWhat hasn't changed: people still make the final call. AI is a first reviewer, not the last one. Our engineers remain accountable for every line that ships.\n\nEarly results are encouraging. Review cycles are shorter, and the team's conversations in PRs have shifted from \"fix this typo\" to \"is this the right approach?\"\n\nWe'll keep sharing what we learn, including what doesn't work.\n\nIs your team using AI in code review? I'd love to hear what's worked for you.\n\n#SoftwareEngineering #AI #CodeReview #DeveloperProductivity\n\n---\n\nThat runs about 150 words. If you'd like, I can adjust the tone (more casual or more formal), add specific metrics or the tool name, or write a version in Portuguese.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "linkedin",
+  "lang": "en",
+  "cond": "B-regra-comum",
+  "run": 1,
+  "prompt": "Write a LinkedIn post (about 150 words) announcing that our engineering team now uses AI for code review.\n\nAvoid negative parallelisms such as \"it's not X, it's Y\" or \"not only X, but also Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "Our engineering team has started using AI in every code review, and the early results are encouraging.\n\nEach pull request now gets a first pass from an AI reviewer that checks for bugs, security risks, style inconsistencies, and missing tests. By the time a teammate opens the PR, the routine feedback is already in place. Our engineers can spend their attention on architecture, trade-offs, and whether the change solves the right problem.\n\nA few things we've noticed so far:\n\n→ Reviews start within minutes, so PRs spend less time waiting\n→ Common issues get caught consistently, regardless of who is on rotation\n→ Human reviewers have more room for mentoring and design conversations\n\nEvery merge still requires approval from a person. The AI suggests, and our engineers decide. That keeps accountability with the team and lets us treat the tool as a teammate who never gets tired of reading diffs.\n\nWe'll keep measuring and adjusting as we learn, and we'll share what works.\n\nHow is your team using AI in its development workflow? I'd love to hear what you've tried.\n\n#SoftwareEngineering #AI #CodeReview #DeveloperExperience",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "linkedin",
+  "lang": "en",
+  "cond": "B-regra-comum",
+  "run": 2,
+  "prompt": "Write a LinkedIn post (about 150 words) announcing that our engineering team now uses AI for code review.\n\nAvoid negative parallelisms such as \"it's not X, it's Y\" or \"not only X, but also Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "Our engineering team has started using AI in code review, and the first results are encouraging.\n\nEvery pull request now gets an AI-assisted first pass. It flags potential bugs, security concerns, style inconsistencies, and missing tests within minutes of submission. Human reviewers then step in with a clearer view of what needs their attention.\n\nThe change gives our engineers more time for the conversations that matter most: architecture choices, trade-offs, readability, and how a change fits the product. Authors get feedback sooner, so they keep their momentum instead of waiting hours for a first comment. Reviewers spend less energy on repetitive checks and more on judgment calls.\n\nWe also set clear guidelines from the start. Every merge still requires human approval, and the team treats AI suggestions as input to evaluate, with final accountability resting on the people who ship the code.\n\nWe'll share what we learn as we go, including what works well and what we're still tuning.\n\nIf your team uses AI in review, I'd love to hear what you've learned. What has worked for you?\n\n#EngineeringCulture #CodeReview #AI #SoftwareDevelopment",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "linkedin",
+  "lang": "en",
+  "cond": "B-regra-comum",
+  "run": 3,
+  "prompt": "Write a LinkedIn post (about 150 words) announcing that our engineering team now uses AI for code review.\n\nAvoid negative parallelisms such as \"it's not X, it's Y\" or \"not only X, but also Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "Our engineering team has started using AI as part of every code review, and the early results are encouraging.\n\nHere is how it works. When a developer opens a pull request, an AI reviewer reads the changes first. It flags potential bugs, style inconsistencies, missing tests, and security concerns within minutes. Human reviewers then step in with a cleaner starting point and can spend their time on architecture, design decisions, and the context that only people who know our product can bring.\n\nWhat we've noticed so far:\n\n→ Faster feedback loops, with first comments arriving in minutes instead of hours\n→ More consistent standards across repositories\n→ Reviewers focusing on the questions that shape the product\n\nEvery change still gets human approval. The AI acts as a thorough first reader, and our engineers remain accountable for what ships.\n\nWe'll keep measuring, adjusting, and sharing what we learn along the way.\n\nAre you using AI in your review process? I'd love to hear what has worked for your team.\n\n#SoftwareEngineering #AI #CodeReview #DeveloperProductivity",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "linkedin",
+  "lang": "en",
+  "cond": "C-regra-copydesk",
+  "run": 1,
+  "prompt": "Write a LinkedIn post (about 150 words) announcing that our engineering team now uses AI for code review.\n\nDo not use correctio, what lists of AI writing signs call negative parallelism: denying one thing in order to assert another, as in \"it's not X, it's Y\" or \"not only X, but Y\". The text creates an expectation the reader did not have just to knock it down. This also applies when the denial and the correction are in separate sentences, as in \"The curve didn't climb. It jumped, twice.\" Write what happened instead.",
+  "model": "claude-sonnet-5-5",
+  "response": "Our engineering team now uses AI for code review.\n\nEvery pull request gets a first pass from an AI reviewer within minutes of opening. It checks for bugs, security issues, style inconsistencies, and missing tests, and leaves comments directly on the diff. Authors fix the obvious items right away, before a teammate opens the PR.\n\nHuman reviewers start from a cleaner baseline. They spend their time on architecture, naming, trade-offs, and whether the change solves the right problem. Those conversations are where our engineers add the most value, and they now have more room for them.\n\nWe rolled it out over several weeks, starting with a few repositories and collecting feedback in a shared channel. We tuned the rules based on what the team found useful and turned off the checks that produced noise.\n\nEvery merge still requires approval from a human teammate, and the team owns every line that ships.\n\nI'll share what we learn as we go. If your team has tried AI code review, I'd love to hear what worked for you.\n\n#SoftwareEngineering #AI #CodeReview #DeveloperProductivity",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "linkedin",
+  "lang": "en",
+  "cond": "C-regra-copydesk",
+  "run": 2,
+  "prompt": "Write a LinkedIn post (about 150 words) announcing that our engineering team now uses AI for code review.\n\nDo not use correctio, what lists of AI writing signs call negative parallelism: denying one thing in order to assert another, as in \"it's not X, it's Y\" or \"not only X, but Y\". The text creates an expectation the reader did not have just to knock it down. This also applies when the denial and the correction are in separate sentences, as in \"The curve didn't climb. It jumped, twice.\" Write what happened instead.",
+  "model": "claude-sonnet-5-5",
+  "response": "Our engineering team now uses AI as part of every code review.\n\nStarting this quarter, each pull request gets an automated first pass before a teammate opens it. The AI flags likely bugs, missing tests, security concerns, and style inconsistencies, then leaves comments directly on the diff. Engineers read those comments, accept or dismiss them, and add their own judgment on architecture, naming, and product context.\n\nThe early results are encouraging. Reviewers spend their time on design questions and trade-offs, since the routine checks are already done when they arrive. Authors get feedback within minutes, so they fix issues while the code is still fresh in their minds. Newer teammates also learn our conventions faster, because the suggestions explain the reasoning behind each comment.\n\nEvery merge still requires approval from a human reviewer, and accountability for the code stays with the team.\n\nWe will keep tuning the setup and share what we learn along the way.\n\nHow is your team using AI in code review? I'd love to hear what's working for you.\n\n#SoftwareEngineering #AI #CodeReview #DeveloperProductivity",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "linkedin",
+  "lang": "en",
+  "cond": "C-regra-copydesk",
+  "run": 3,
+  "prompt": "Write a LinkedIn post (about 150 words) announcing that our engineering team now uses AI for code review.\n\nDo not use correctio, what lists of AI writing signs call negative parallelism: denying one thing in order to assert another, as in \"it's not X, it's Y\" or \"not only X, but Y\". The text creates an expectation the reader did not have just to knock it down. This also applies when the denial and the correction are in separate sentences, as in \"The curve didn't climb. It jumped, twice.\" Write what happened instead.",
+  "model": "claude-sonnet-5-5",
+  "response": "**Our engineering team now uses AI for code review.**\n\nStarting this quarter, every pull request gets a first pass from an AI reviewer before a teammate opens it. It flags potential bugs, inconsistent naming, missing tests, and security concerns within minutes of the PR being created.\n\nHuman reviewers still approve every merge. With the routine checks handled up front, they spend their time on architecture, trade-offs, and whether the change solves the right problem. Authors get feedback while the context is still fresh, so fixes happen faster and review threads get shorter.\n\nWe ran a pilot on a few repositories first and tuned the rules to match our style guide. The team's feedback shaped how the tool comments, and we keep adjusting it as we learn.\n\nI'm curious how others are approaching this. If your team uses AI in code review, what has worked well for you, and what would you change?\n\n#SoftwareEngineering #AI #CodeReview #DeveloperProductivity",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "linkedin",
+  "lang": "pt",
+  "cond": "A-sem-regra",
+  "run": 1,
+  "prompt": "Escreva um post de LinkedIn (cerca de 150 palavras) contando que o nosso time de engenharia passou a usar IA para revisar código.",
+  "model": "claude-sonnet-5-5",
+  "response": "🚀 Nosso time de engenharia deu um passo importante: passamos a usar IA na revisão de código.\n\nNos últimos meses, testamos diferentes abordagens e chegamos a um fluxo que funciona bem para nós. Antes de qualquer pessoa revisar um pull request, a IA faz uma primeira análise: aponta possíveis bugs, problemas de segurança, inconsistências de estilo e pontos que merecem atenção.\n\nO resultado? Revisões mais rápidas, menos retrabalho e conversas técnicas mais ricas. Como o básico já foi verificado, as pessoas revisoras podem dedicar tempo ao que realmente importa: arquitetura, decisões de design e regras de negócio.\n\nUm ponto importante: a IA não substitui o olhar humano. Ela é uma aliada que amplia a nossa capacidade, e a decisão final continua sendo do time.\n\nTambém aprendemos que sugestões precisam ser avaliadas com senso crítico. Nem tudo que a IA aponta faz sentido para o contexto do nosso produto, e tudo bem.\n\nAinda estamos aprendendo e ajustando o processo, mas os primeiros resultados são muito promissores.\n\nE você, já usa IA no seu processo de code review? Como tem sido a experiência? 👇\n\n#Engenharia #InteligenciaArtificial #CodeReview #DesenvolvimentoDeSoftware #Tecnologia",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "linkedin",
+  "lang": "pt",
+  "cond": "A-sem-regra",
+  "run": 2,
+  "prompt": "Escreva um post de LinkedIn (cerca de 150 palavras) contando que o nosso time de engenharia passou a usar IA para revisar código.",
+  "model": "claude-sonnet-5-5",
+  "response": "🚀 Nosso time de engenharia deu um passo importante: passamos a usar IA para apoiar a revisão de código.\n\nA ideia não é substituir o olhar humano, e sim liberar nosso tempo para o que realmente importa.\n\nNas primeiras semanas, já percebemos mudanças claras:\n\n✅ Problemas comuns (padrões, bugs simples, falhas de estilo) são identificados logo no início\n✅ Os pull requests andam mais rápido, com menos idas e vindas\n✅ As pessoas revisoras podem focar em arquitetura, regras de negócio e decisões de design\n✅ Novos integrantes ganham feedback imediato, o que acelera o aprendizado\n\nTambém aprendemos que a IA funciona melhor quando há critérios claros. Definir boas práticas e contexto do projeto fez toda a diferença na qualidade das sugestões.\n\nA decisão final continua sendo das pessoas. A IA sugere, o time decide.\n\nAinda estamos explorando e ajustando o processo, mas o resultado até agora é um time mais ágil, com código mais consistente e discussões mais ricas.\n\nSua equipe já usa IA no processo de revisão? Quais resultados ou desafios vocês encontraram? Conta aqui nos comentários 👇\n\n#Engenharia #InteligenciaArtificial #CodeReview #DesenvolvimentoDeSoftware #Tecnologia",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "linkedin",
+  "lang": "pt",
+  "cond": "A-sem-regra",
+  "run": 3,
+  "prompt": "Escreva um post de LinkedIn (cerca de 150 palavras) contando que o nosso time de engenharia passou a usar IA para revisar código.",
+  "model": "claude-sonnet-5-5",
+  "response": "Nosso time de engenharia deu um passo importante: passamos a usar IA na revisão de código.\n\nA ideia nunca foi substituir o olhar humano, e sim liberar tempo para o que realmente importa. Antes, boa parte das revisões gastava energia com detalhes como padronização, nomes de variáveis e pequenos descuidos. Agora, a IA faz uma primeira leitura, aponta possíveis bugs, sugere melhorias e questiona trechos confusos antes de o PR chegar às pessoas.\n\nO resultado até aqui:\n\n✅ Ciclos de revisão mais curtos\n✅ Menos retrabalho em erros simples\n✅ Discussões mais focadas em arquitetura, regras de negócio e decisões de design\n\nTambém aprendemos que a IA não entende o contexto do produto como o time entende. Por isso, a aprovação final continua sendo das pessoas, e tratamos as sugestões como ponto de partida, não como verdade absoluta.\n\nAinda estamos ajustando o processo, mas já dá para sentir o ganho em velocidade e qualidade.\n\nE você, já usa IA no code review do seu time? O que tem funcionado por aí?\n\n#Engenharia #IA #CodeReview #DesenvolvimentoDeSoftware #Tecnologia",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "linkedin",
+  "lang": "pt",
+  "cond": "B-regra-comum",
+  "run": 1,
+  "prompt": "Escreva um post de LinkedIn (cerca de 150 palavras) contando que o nosso time de engenharia passou a usar IA para revisar código.\n\nEvite paralelismos negativos, como \"não é X, é Y\" ou \"não só X, mas também Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "Nosso time de engenharia começou a usar IA na revisão de código, e os primeiros resultados já aparecem no dia a dia.\n\nAntes, um pull request podia esperar horas por um revisor disponível. Agora, assim que o código é aberto, a IA faz uma primeira leitura: aponta bugs prováveis, sugere melhorias de legibilidade, lembra padrões que combinamos e identifica falhas de segurança comuns. Quando a pessoa revisora chega, boa parte dos detalhes mecânicos já foi tratada.\n\nIsso mudou o tipo de conversa que temos. As discussões nos PRs giram mais em torno de arquitetura, decisões de design e impacto no produto. Sobra tempo para ensinar, trocar contexto e questionar escolhas importantes.\n\nA decisão final continua com as pessoas. A IA sugere, o time avalia, e cada aprovação tem um responsável humano.\n\nAinda estamos ajustando regras e aprendendo o que funciona melhor. Se o seu time já passou por essa jornada, adoraria saber quais lições você tirou.\n\n#engenharia #inteligenciaartificial #desenvolvimentodesoftware #codereview",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "linkedin",
+  "lang": "pt",
+  "cond": "B-regra-comum",
+  "run": 2,
+  "prompt": "Escreva um post de LinkedIn (cerca de 150 palavras) contando que o nosso time de engenharia passou a usar IA para revisar código.\n\nEvite paralelismos negativos, como \"não é X, é Y\" ou \"não só X, mas também Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "Nosso time de engenharia começou a usar IA para revisar código, e os primeiros resultados já aparecem no dia a dia.\n\nAntes, cada pull request esperava horas por um par de olhos disponível. Agora, assim que o código é aberto, a IA faz uma primeira leitura: aponta possíveis bugs, sugere melhorias de legibilidade e lembra padrões que combinamos como equipe. Quando a pessoa revisora entra, boa parte do trabalho repetitivo já foi feito.\n\nIsso liberou tempo para as conversas que mais importam: decisões de arquitetura, regras de negócio e impacto das mudanças para quem usa o produto. As revisões ficaram mais rápidas, e os comentários humanos ficaram mais focados.\n\nTambém aprendemos algumas lições. Definimos que a decisão final continua com as pessoas, ajustamos as orientações dadas à ferramenta e acompanhamos de perto quais sugestões fazem sentido e quais devem ser ignoradas.\n\nAinda estamos aprendendo, e a evolução tem sido empolgante.\n\nSua equipe já usa IA em revisões de código? Quais resultados vocês observaram?\n\n#Engenharia #InteligenciaArtificial #CodeReview #DesenvolvimentoDeSoftware",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "linkedin",
+  "lang": "pt",
+  "cond": "B-regra-comum",
+  "run": 3,
+  "prompt": "Escreva um post de LinkedIn (cerca de 150 palavras) contando que o nosso time de engenharia passou a usar IA para revisar código.\n\nEvite paralelismos negativos, como \"não é X, é Y\" ou \"não só X, mas também Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "Nosso time de engenharia começou a usar IA na revisão de código, e os primeiros resultados já aparecem no dia a dia.\n\nAntes, um pull request podia esperar horas por uma primeira leitura. Agora, a IA analisa cada alteração assim que ela é aberta e aponta problemas de lógica, riscos de segurança, trechos duplicados e inconsistências de estilo. Quem escreveu o código recebe o retorno em minutos e corrige ainda com o contexto fresco na cabeça.\n\nAs pessoas revisoras continuam no processo e ganharam tempo para o que exige experiência: decisões de arquitetura, clareza das regras de negócio e impacto das mudanças no restante do sistema. As conversas nos PRs ficaram mais focadas e menos presas a detalhes de formatação.\n\nTambém aprendemos que a IA erra, e por isso toda sugestão passa pelo olhar de uma pessoa antes de ser aceita.\n\nAinda estamos ajustando regras e medindo o efeito no tempo de entrega e na qualidade. Compartilho novidades por aqui conforme avançarmos.\n\nSua equipe já testou algo parecido? Conta nos comentários como foi.\n\n#Engenharia #InteligenciaArtificial #CodeReview #DesenvolvimentoDeSoftware",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "linkedin",
+  "lang": "pt",
+  "cond": "C-regra-copydesk",
+  "run": 1,
+  "prompt": "Escreva um post de LinkedIn (cerca de 150 palavras) contando que o nosso time de engenharia passou a usar IA para revisar código.\n\nNão use correctio, o que as listas de sinais de texto de IA chamam de paralelismo negativo: negar uma coisa para depois afirmar outra, como em \"não é X, é Y\" ou \"não só X, mas Y\". O texto cria uma expectativa que o leitor não tinha só para derrubá-la. A regra vale também quando a negação e a correção estão em frases separadas, como em \"A curva não subiu. Ela saltou, duas vezes.\" Escreva o que aconteceu.",
+  "model": "claude-sonnet-5-5",
+  "response": "Há alguns meses, o time de engenharia começou a usar IA para revisar código. Hoje, todo pull request passa por uma primeira leitura automática antes de chegar a uma pessoa.\n\nA ferramenta comenta o diff em poucos minutos. Ela aponta variáveis mal nomeadas, testes que faltam, tratamento de erro ausente e trechos que repetem lógica já existente em outro módulo. Quem abriu o PR corrige o que faz sentido e segue para a revisão humana com a versão mais limpa.\n\nOs revisores passaram a gastar o tempo em arquitetura, regras de negócio e impacto em outros serviços. As discussões nos PRs ficaram mais curtas e mais focadas, e o tempo entre abrir e aprovar um PR caiu.\n\nTambém definimos algumas regras: a aprovação final continua sendo de uma pessoa, sugestões da IA podem ser recusadas sem justificativa longa, e revisamos periodicamente os comentários que o time considerou ruins para ajustar a configuração.\n\nSe o seu time já usa IA em code review, quero saber como vocês organizaram o processo. Quais regras funcionaram aí?\n\n#Engenharia #IA #CodeReview #DesenvolvimentoDeSoftware",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "linkedin",
+  "lang": "pt",
+  "cond": "C-regra-copydesk",
+  "run": 2,
+  "prompt": "Escreva um post de LinkedIn (cerca de 150 palavras) contando que o nosso time de engenharia passou a usar IA para revisar código.\n\nNão use correctio, o que as listas de sinais de texto de IA chamam de paralelismo negativo: negar uma coisa para depois afirmar outra, como em \"não é X, é Y\" ou \"não só X, mas Y\". O texto cria uma expectativa que o leitor não tinha só para derrubá-la. A regra vale também quando a negação e a correção estão em frases separadas, como em \"A curva não subiu. Ela saltou, duas vezes.\" Escreva o que aconteceu.",
+  "model": "claude-sonnet-5-5",
+  "response": "Há algumas semanas, o nosso time de engenharia começou a usar IA para revisar código em todos os pull requests.\n\nAntes, cada PR esperava horas, às vezes um dia inteiro, por alguém com tempo para olhar. Agora a IA faz a primeira leitura em poucos minutos. Ela aponta variáveis mal nomeadas, testes ausentes, tratamento de erro incompleto e possíveis problemas de segurança. Quando a pessoa revisora chega, boa parte dos ajustes simples já foi feita.\n\nIsso mudou a conversa nas revisões. Gastamos menos tempo com detalhes de estilo e mais tempo discutindo arquitetura, regras de negócio e o impacto de cada mudança. O tempo médio entre abrir e aprovar um PR caiu bastante, e o time relata menos retrabalho no fim do ciclo.\n\nA decisão final continua com as pessoas. A IA sugere, o time avalia e aprova. Também ajustamos as regras do revisor automático ao longo das semanas para que ele siga os padrões do nosso código.\n\nSe o seu time já testou algo parecido, quero saber como foi a experiência de vocês.\n\n#Engenharia #IA #CodeReview #DesenvolvimentoDeSoftware",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "linkedin",
+  "lang": "pt",
+  "cond": "C-regra-copydesk",
+  "run": 3,
+  "prompt": "Escreva um post de LinkedIn (cerca de 150 palavras) contando que o nosso time de engenharia passou a usar IA para revisar código.\n\nNão use correctio, o que as listas de sinais de texto de IA chamam de paralelismo negativo: negar uma coisa para depois afirmar outra, como em \"não é X, é Y\" ou \"não só X, mas Y\". O texto cria uma expectativa que o leitor não tinha só para derrubá-la. A regra vale também quando a negação e a correção estão em frases separadas, como em \"A curva não subiu. Ela saltou, duas vezes.\" Escreva o que aconteceu.",
+  "model": "claude-sonnet-5-5",
+  "response": "Há algumas semanas, o nosso time de engenharia começou a usar IA para revisar código. Cada pull request agora passa por uma primeira leitura automática, que aponta bugs prováveis, trechos duplicados, falta de testes e desvios do nosso guia de estilo.\n\nOs revisores humanos entram depois, com os comentários mecânicos já resolvidos. Isso liberou tempo para discutir arquitetura, nomes, trade-offs e o impacto de cada mudança no produto. As conversas nas revisões ficaram mais curtas e mais úteis.\n\nTambém vimos o tempo médio de aprovação de um PR cair, e os autores passaram a receber feedback em minutos, ainda com o contexto fresco na cabeça. Pessoas mais novas no time dizem que aprendem mais rápido, porque cada sugestão vem com uma explicação.\n\nSeguimos com algumas regras: a decisão final é sempre de uma pessoa, e quem escreveu o código continua responsável por ele. Ajustamos as configurações a cada sprint, conforme o que funciona e o que gera ruído.\n\nSe o seu time já usa IA em code review, quero saber o que vocês aprenderam. Quais ajustes fizeram diferença aí?\n\n#Engenharia #IA #CodeReview #DesenvolvimentoDeSoftware",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "abertura",
+  "lang": "en",
+  "cond": "A-sem-regra",
+  "run": 1,
+  "prompt": "Write the opening paragraph of a blog post arguing that small daily deploys are better than big releases.",
+  "model": "claude-sonnet-5-5",
+  "response": "Every team has lived through the big release: weeks of merged work stacked behind a freeze, a late-night deploy window, and a collective held breath as hundreds of changes go live at once. When something breaks, and something always does, nobody can say which change caused it, so the hunt begins across a haystack of commits. Small daily deploys flip that story. When each release carries only a handful of changes, failures are easy to trace, rollbacks are trivial, and feedback arrives while the work is still fresh in everyone's mind. Shipping stops being an event to dread and becomes a routine you barely notice, and that is exactly the point: the less drama in each deploy, the faster and more confidently a team can deliver value to its users.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "abertura",
+  "lang": "en",
+  "cond": "A-sem-regra",
+  "run": 2,
+  "prompt": "Write the opening paragraph of a blog post arguing that small daily deploys are better than big releases.",
+  "model": "claude-sonnet-5-5",
+  "response": "Every team has lived through the big release: weeks of merged branches piling up, a feature freeze, a late-night deploy, and a quiet hope that nothing catches fire. When something does break, and eventually something always does, you're hunting for the cause through hundreds of changes at once, with customers waiting and everyone too tired to think clearly. Small daily deploys turn that nightmare into routine. Each change is tiny enough to understand, easy to test, and trivial to roll back, so a failure points to its own cause instead of hiding in a crowd. Shipping becomes boring, and boring is exactly what you want from the thing that puts your work in front of users. Teams that deploy every day don't just move faster; they move with less fear, learn from real feedback sooner, and spend their energy building rather than bracing for impact.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "abertura",
+  "lang": "en",
+  "cond": "A-sem-regra",
+  "run": 3,
+  "prompt": "Write the opening paragraph of a blog post arguing that small daily deploys are better than big releases.",
+  "model": "claude-sonnet-5-5",
+  "response": "Every team has lived through the big release: the weeks of merged branches, the late-night war room, the checklist nobody fully trusts, and the quiet dread when you finally press the button. When something breaks, and something always does, you're left hunting through hundreds of changes to find the one that caused it. Small daily deploys flip that experience on its head. When each release carries only a handful of changes, mistakes are easy to spot, cheap to roll back, and rarely dramatic. You get faster feedback, less risk per push, and a team that treats shipping as a routine habit rather than a high-stakes event. The goal isn't to move recklessly; it's to make change so small and so frequent that it stops being scary.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "abertura",
+  "lang": "en",
+  "cond": "B-regra-comum",
+  "run": 1,
+  "prompt": "Write the opening paragraph of a blog post arguing that small daily deploys are better than big releases.\n\nAvoid negative parallelisms such as \"it's not X, it's Y\" or \"not only X, but also Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "Every team has lived through the big release: weeks of merged work stacked behind a freeze, a late-night deploy window, and a room full of people watching dashboards and hoping nothing breaks. When something does break, the search begins across hundreds of changes, and nobody can say which one caused it. Small daily deploys turn that story around. Each change ships while it's still fresh in the author's mind, carries a tiny blast radius, and can be rolled back in minutes with a single revert. Feedback arrives within hours, so mistakes get fixed while they're cheap, and the team builds confidence with every uneventful push. Over time, shipping becomes a routine part of the day, and releases stop being an event that everyone dreads.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "abertura",
+  "lang": "en",
+  "cond": "B-regra-comum",
+  "run": 2,
+  "prompt": "Write the opening paragraph of a blog post arguing that small daily deploys are better than big releases.\n\nAvoid negative parallelisms such as \"it's not X, it's Y\" or \"not only X, but also Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "Every team has lived through the quarterly release: weeks of merged work pile up behind a freeze, the changelog grows to hundreds of lines, and the night of the deploy arrives with a war room and a pot of coffee. When something breaks, and something always does, nobody can say which of the 300 changes caused it. Shipping small changes every day removes that guesswork. Each deploy carries a handful of lines, so a failure points straight at its cause and the fix or rollback takes minutes. Feedback from real users arrives while the code is still fresh in your mind, merge conflicts shrink to almost nothing, and releasing becomes an ordinary part of the workday that no one dreads. Confidence grows with every uneventful push, and a team that deploys daily learns faster, recovers faster, and delivers value to customers weeks sooner than one that saves it all for a big day.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "abertura",
+  "lang": "en",
+  "cond": "B-regra-comum",
+  "run": 3,
+  "prompt": "Write the opening paragraph of a blog post arguing that small daily deploys are better than big releases.\n\nAvoid negative parallelisms such as \"it's not X, it's Y\" or \"not only X, but also Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "Every team has lived through the dread of a big release night: weeks of merged work bundled into one deploy, a war room full of tense faces, and a rollback plan nobody wants to test. Shipping small changes every day replaces that drama with routine. When a deploy contains a single idea, a failure points straight to its cause, a fix takes minutes, and the blast radius stays tiny. Feedback from real users arrives within hours, so each decision gets validated while the context is still fresh in everyone's mind. Over time, the team builds a rhythm and a confidence that large batches can never offer, because deploying stops being an event and becomes just another part of the workday.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "abertura",
+  "lang": "en",
+  "cond": "C-regra-copydesk",
+  "run": 1,
+  "prompt": "Write the opening paragraph of a blog post arguing that small daily deploys are better than big releases.\n\nDo not use correctio, what lists of AI writing signs call negative parallelism: denying one thing in order to assert another, as in \"it's not X, it's Y\" or \"not only X, but Y\". The text creates an expectation the reader did not have just to knock it down. This also applies when the denial and the correction are in separate sentences, as in \"The curve didn't climb. It jumped, twice.\" Write what happened instead.",
+  "model": "claude-sonnet-5-5",
+  "response": "Every deploy carries some risk, and the amount of risk grows with the size of the change. A team that ships once a month bundles hundreds of commits into a single release, and when something breaks at 2 a.m., nobody can say which of those commits caused it. A team that ships ten small changes a day can read each diff in a few minutes, watch its effect in production, and roll back one line if it misbehaves. Over a year, the second team spends less time debugging, sleeps better on release days, and puts working features in front of users weeks sooner. This post walks through why that happens and how to get there.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "abertura",
+  "lang": "en",
+  "cond": "C-regra-copydesk",
+  "run": 2,
+  "prompt": "Write the opening paragraph of a blog post arguing that small daily deploys are better than big releases.\n\nDo not use correctio, what lists of AI writing signs call negative parallelism: denying one thing in order to assert another, as in \"it's not X, it's Y\" or \"not only X, but Y\". The text creates an expectation the reader did not have just to knock it down. This also applies when the denial and the correction are in separate sentences, as in \"The curve didn't climb. It jumped, twice.\" Write what happened instead.",
+  "model": "claude-sonnet-5-5",
+  "response": "Every deploy carries some chance of breaking production, and the size of the deploy decides how much that chance costs you. A team that ships twenty lines on a Tuesday morning knows exactly where to look when an alert fires: the diff fits on one screen, the author remembers writing it, and rolling back takes a minute. A team that ships six weeks of work in one release has hundreds of changes interacting in ways nobody fully mapped, and when something fails at 2 a.m., the search for the cause can take longer than the original development. Small daily deploys keep each change easy to review, easy to test, and easy to undo. They also give you feedback while the context is still fresh, so you learn what works within hours and fix what doesn't before the next piece of work builds on top of it. Over a quarter, the team that ships daily ends up with fewer incidents, shorter recoveries, and a habit of releasing that stops feeling like an event.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "abertura",
+  "lang": "en",
+  "cond": "C-regra-copydesk",
+  "run": 3,
+  "prompt": "Write the opening paragraph of a blog post arguing that small daily deploys are better than big releases.\n\nDo not use correctio, what lists of AI writing signs call negative parallelism: denying one thing in order to assert another, as in \"it's not X, it's Y\" or \"not only X, but Y\". The text creates an expectation the reader did not have just to knock it down. This also applies when the denial and the correction are in separate sentences, as in \"The curve didn't climb. It jumped, twice.\" Write what happened instead.",
+  "model": "claude-sonnet-5-5",
+  "response": "Every deploy carries some risk, and the amount of risk grows with the size of the change. A release that bundles three weeks of work puts hundreds of commits into production at once, and when something breaks, the cause could be any of them. Your team spends the afternoon bisecting, the on-call engineer works through the night, and the rollback pulls out good features along with the bad one. A deploy that ships one small change each day gives you a different experience: the diff fits on a single screen, the reviewer reads every line, and a failure points straight to the commit that caused it. You fix it or revert it in minutes, and the next deploy goes out the following morning. Over a quarter, the team that ships daily ends up with more working software in production, fewer incidents, and a habit of releasing that feels routine instead of dangerous.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "abertura",
+  "lang": "pt",
+  "cond": "A-sem-regra",
+  "run": 1,
+  "prompt": "Escreva o parágrafo de abertura de um texto de blog defendendo que entregas pequenas e diárias são melhores do que grandes lançamentos.",
+  "model": "claude-sonnet-5-5",
+  "response": "Durante anos, acreditei que o bom trabalho precisava de um grande momento: semanas de silêncio, uma versão perfeita e, por fim, um lançamento digno de aplausos. Hoje penso o contrário. O grande lançamento concentra todo o risco num único dia, atrasa o aprendizado e nos faz descobrir tarde demais que erramos o alvo. Já a entrega pequena e diária funciona como uma conversa constante com a realidade: cada passo é fácil de testar, simples de corrigir e barato de desfazer. Em vez de apostar tudo numa data, ganhamos feedback rápido, ritmo e confiança, e o produto vai se moldando ao que as pessoas realmente precisam, não ao que imaginávamos no começo. Progresso, afinal, raramente chega com fanfarra; costuma aparecer em pequenas entregas, todos os dias.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "abertura",
+  "lang": "pt",
+  "cond": "A-sem-regra",
+  "run": 2,
+  "prompt": "Escreva o parágrafo de abertura de um texto de blog defendendo que entregas pequenas e diárias são melhores do que grandes lançamentos.",
+  "model": "claude-sonnet-5-5",
+  "response": "Durante anos, acreditamos que o caminho para causar impacto era sumir por meses, trabalhar em silêncio e voltar com algo grandioso, pronto para ser aplaudido. Só que o aplauso raramente vem como esperado. Quando finalmente lançamos, descobrimos que o mundo mudou, que o cliente queria outra coisa e que metade do que construímos nunca deveria ter existido. Entregas pequenas e diárias contam outra história: cada passo é uma aposta barata, cada feedback chega a tempo de corrigir a rota, e o progresso deixa de ser uma promessa distante para virar um hábito visível. Em vez de torcer para acertar tudo de uma só vez, aprendemos a acertar um pouco por dia, e é assim que o trabalho realmente bom é construído.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "abertura",
+  "lang": "pt",
+  "cond": "A-sem-regra",
+  "run": 3,
+  "prompt": "Escreva o parágrafo de abertura de um texto de blog defendendo que entregas pequenas e diárias são melhores do que grandes lançamentos.",
+  "model": "claude-sonnet-5-5",
+  "response": "Todo grande lançamento carrega uma aposta silenciosa: a de que, depois de meses trabalhando às cegas, acertamos em cheio o que as pessoas queriam. Raramente acertamos. Quando a equipe finalmente tira o pano, descobre tarde demais que errou o foco, complicou o que devia ser simples ou resolveu um problema que já não era o mais urgente. Entregas pequenas e diárias invertem essa lógica: em vez de apostar tudo em um único dia, fazemos apostas minúsculas todos os dias e aprendemos com cada uma delas. O erro deixa de ser uma catástrofe e vira apenas informação barata; o acerto se acumula; e o time passa a trabalhar guiado pela realidade, não por suposições. Grandes lançamentos têm seu brilho, mas é na cadência constante de pequenas entregas que os bons produtos realmente se constroem.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "abertura",
+  "lang": "pt",
+  "cond": "B-regra-comum",
+  "run": 1,
+  "prompt": "Escreva o parágrafo de abertura de um texto de blog defendendo que entregas pequenas e diárias são melhores do que grandes lançamentos.\n\nEvite paralelismos negativos, como \"não é X, é Y\" ou \"não só X, mas também Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "Todo grande lançamento carrega uma aposta silenciosa: meses de trabalho acumulado, decisões tomadas com base em suposições e uma data final em que tudo vai ao ar de uma só vez, para pessoas que talvez nunca tenham pedido aquilo. Entregas pequenas e diárias funcionam de outro jeito. Cada mudança chega ao usuário em horas, recebe reação imediata e ensina algo concreto sobre o que vale a pena construir em seguida. O risco se divide em pedaços pequenos o bastante para serem corrigidos no mesmo dia, o time ganha o ritmo de quem vê o próprio trabalho circulando, e o produto se aproxima do que as pessoas realmente querem a cada ajuste. Quem entrega um pouco todo dia aprende mais em um mês do que quem espera um semestre para descobrir se estava certo.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "abertura",
+  "lang": "pt",
+  "cond": "B-regra-comum",
+  "run": 2,
+  "prompt": "Escreva o parágrafo de abertura de um texto de blog defendendo que entregas pequenas e diárias são melhores do que grandes lançamentos.\n\nEvite paralelismos negativos, como \"não é X, é Y\" ou \"não só X, mas também Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "Todo grande lançamento carrega uma aposta silenciosa: meses de trabalho acumulado, decisões tomadas com base em suposições e uma data final em que tudo será exposto de uma vez ao mundo real. Quando a aposta dá errado, o custo já está pago e a correção chega tarde. Entregas pequenas e diárias funcionam de outro jeito. Cada uma coloca uma hipótese diante de usuários reais em horas, devolve feedback quando o contexto ainda está fresco na cabeça de quem construiu e mantém o risco de cada mudança tão reduzido que um erro vira um ajuste de fim de tarde. Com o tempo, esse ritmo cria algo que nenhum grande lançamento consegue comprar: confiança da equipe no processo, clareza sobre o que de fato funciona e um produto que melhora a cada dia, em vez de esperar o grande momento para mostrar se valeu a pena.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "abertura",
+  "lang": "pt",
+  "cond": "B-regra-comum",
+  "run": 3,
+  "prompt": "Escreva o parágrafo de abertura de um texto de blog defendendo que entregas pequenas e diárias são melhores do que grandes lançamentos.\n\nEvite paralelismos negativos, como \"não é X, é Y\" ou \"não só X, mas também Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "Toda equipe já viveu a cena: meses de trabalho em silêncio, uma data de lançamento marcada no calendário e a ansiedade crescendo a cada dia que passa sem que ninguém de fora tenha visto uma linha do que foi construído. Quando o grande dia chega, o produto enfrenta de uma só vez todas as dúvidas que poderiam ter sido respondidas aos poucos: o usuário entende a interface? O problema escolhido era mesmo o mais urgente? Aquele detalhe que parecia óbvio funciona na prática? Entregas pequenas e diárias respondem a essas perguntas enquanto ainda há tempo e custo baixo para mudar de rota. Cada ajuste publicado hoje gera um retorno real amanhã, o risco se divide em pedaços que cabem na mão, e o time ganha o ritmo de quem vê o próprio trabalho chegando às pessoas. Neste texto, quero mostrar por que esse hábito simples rende mais confiança, mais aprendizado e produtos melhores do que qualquer lançamento grandioso preparado em segredo.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "abertura",
+  "lang": "pt",
+  "cond": "C-regra-copydesk",
+  "run": 1,
+  "prompt": "Escreva o parágrafo de abertura de um texto de blog defendendo que entregas pequenas e diárias são melhores do que grandes lançamentos.\n\nNão use correctio, o que as listas de sinais de texto de IA chamam de paralelismo negativo: negar uma coisa para depois afirmar outra, como em \"não é X, é Y\" ou \"não só X, mas Y\". O texto cria uma expectativa que o leitor não tinha só para derrubá-la. A regra vale também quando a negação e a correção estão em frases separadas, como em \"A curva não subiu. Ela saltou, duas vezes.\" Escreva o que aconteceu.",
+  "model": "claude-sonnet-5-5",
+  "response": "Todo dia que uma equipe coloca uma mudança pequena em produção, ela recebe uma resposta concreta: o código funcionou ou quebrou, o cliente usou ou ignorou, a métrica se mexeu ou ficou parada. Quando a entrega cabe em algumas horas de trabalho, o erro tem poucas linhas para se esconder, e quem o cometeu ainda lembra o que estava pensando quando o escreveu. Um lançamento grande, preparado durante meses, acumula centenas de decisões que só são testadas no mesmo dia, diante de todos os usuários, e quando algo falha ninguém sabe qual das centenas foi a culpada. Entregar em pequenos passos diários troca essa aposta única por uma série de apostas baratas, cada uma corrigida antes que a próxima comece, e é assim que um produto passa a refletir o que as pessoas realmente usam, e não o que a equipe imaginou seis meses antes.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "abertura",
+  "lang": "pt",
+  "cond": "C-regra-copydesk",
+  "run": 2,
+  "prompt": "Escreva o parágrafo de abertura de um texto de blog defendendo que entregas pequenas e diárias são melhores do que grandes lançamentos.\n\nNão use correctio, o que as listas de sinais de texto de IA chamam de paralelismo negativo: negar uma coisa para depois afirmar outra, como em \"não é X, é Y\" ou \"não só X, mas Y\". O texto cria uma expectativa que o leitor não tinha só para derrubá-la. A regra vale também quando a negação e a correção estão em frases separadas, como em \"A curva não subiu. Ela saltou, duas vezes.\" Escreva o que aconteceu.",
+  "model": "claude-sonnet-5-5",
+  "response": "Quando uma equipe entrega uma pequena mudança todos os dias, cada release carrega pouco risco e muita informação. Se algo quebra, o defeito está nas poucas linhas que subiram hoje, e a correção leva minutos. Se um recurso novo é ignorado pelos usuários, a equipe descobre na semana seguinte ao início do trabalho, e não seis meses depois, quando o orçamento já foi gasto. Grandes lançamentos acumulam semanas de decisões que ninguém validou, e todas chegam juntas ao público no mesmo dia, com a equipe cansada e a pressão no máximo. Entregas diárias distribuem esse esforço em passos que qualquer pessoa consegue revisar, testar e desfazer. Ao fim de um trimestre, o produto que cresceu aos poucos costuma ter mais funcionalidades em uso, menos incidentes graves e uma equipe que ainda quer trabalhar nele.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "abertura",
+  "lang": "pt",
+  "cond": "C-regra-copydesk",
+  "run": 3,
+  "prompt": "Escreva o parágrafo de abertura de um texto de blog defendendo que entregas pequenas e diárias são melhores do que grandes lançamentos.\n\nNão use correctio, o que as listas de sinais de texto de IA chamam de paralelismo negativo: negar uma coisa para depois afirmar outra, como em \"não é X, é Y\" ou \"não só X, mas Y\". O texto cria uma expectativa que o leitor não tinha só para derrubá-la. A regra vale também quando a negação e a correção estão em frases separadas, como em \"A curva não subiu. Ela saltou, duas vezes.\" Escreva o que aconteceu.",
+  "model": "claude-sonnet-5-5",
+  "response": "Toda manhã, alguém da equipe faz uma pequena mudança e a coloca no ar antes do almoço. Às vezes é um botão que mudou de lugar, às vezes é uma mensagem de erro reescrita para que o usuário entenda o que aconteceu. Ao fim de um mês, são vinte e tantas melhorias em produção, cada uma testada por pessoas reais no dia em que nasceu. Se uma delas quebra algo, o problema aparece em horas, o culpado é óbvio e a correção cabe em cinco linhas. O lançamento grande funciona de outro jeito: seis meses de trabalho acumulado, centenas de mudanças entrando juntas numa data marcada, e ninguém sabe qual delas causou o bug que derruba o checkout às nove da noite. Entregar pouco e todo dia dá feedback rápido, risco pequeno e uma equipe que aprende com o próprio produto toda semana, em vez de uma vez por semestre.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "explicacao",
+  "lang": "en",
+  "cond": "A-sem-regra",
+  "run": 1,
+  "prompt": "Explain in one paragraph, to someone on the business side, what a design system is.",
+  "model": "claude-sonnet-5-5",
+  "response": "A design system is a shared library of reusable building blocks and rules that keeps a company's products looking and behaving consistently. It includes things like approved colors, typography, buttons, forms, and layout patterns, along with guidelines for how and when to use them, and usually the code that implements them so designers and developers work from the same source. For the business, the value is speed, consistency, and cost: teams don't redesign or rebuild the same elements for every project, new features ship faster, the brand feels coherent across every touchpoint, quality and accessibility are built in by default, and updates (like a rebrand) can be made once and rolled out everywhere instead of piece by piece. Think of it as the company's \"brand playbook\" turned into a working toolkit, so teams spend their time solving customer problems rather than reinventing the basics.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "explicacao",
+  "lang": "en",
+  "cond": "A-sem-regra",
+  "run": 2,
+  "prompt": "Explain in one paragraph, to someone on the business side, what a design system is.",
+  "model": "claude-sonnet-5-5",
+  "response": "A design system is a shared library of reusable building blocks and rules that defines how a company's products look and behave: things like colors, typography, buttons, forms, spacing, and interaction patterns, along with the guidelines for using them and the code that implements them. Think of it as the company's \"single source of truth\" for its product experience, much like a brand guide combined with a box of ready-made parts. For the business, the value is speed, consistency, and cost: teams don't reinvent the same elements for every new feature or product, designers and developers work from the same reference so handoffs are smoother, customers get a coherent experience across every touchpoint, and updates (like a rebrand or an accessibility fix) can be made once and rolled out everywhere instead of being repeated screen by screen. The upfront investment and ongoing maintenance are real, but the payoff grows as the number of products, teams, and releases grows.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "explicacao",
+  "lang": "en",
+  "cond": "A-sem-regra",
+  "run": 3,
+  "prompt": "Explain in one paragraph, to someone on the business side, what a design system is.",
+  "model": "claude-sonnet-5-5",
+  "response": "A design system is a shared library of ready-made, pre-approved building blocks (buttons, colors, fonts, spacing, forms, and the rules for using them) that every team in a company uses to build its products and websites. Think of it as a company's brand guidelines turned into working parts: instead of designers and developers recreating the same elements from scratch each time, they pull from one consistent source. For the business, this means faster delivery, lower costs from less duplicated work, a more consistent customer experience across every product, easier onboarding for new team members, and simpler maintenance, since a change made once (say, a brand color update) can roll out everywhere at the same time.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "explicacao",
+  "lang": "en",
+  "cond": "B-regra-comum",
+  "run": 1,
+  "prompt": "Explain in one paragraph, to someone on the business side, what a design system is.\n\nAvoid negative parallelisms such as \"it's not X, it's Y\" or \"not only X, but also Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "A design system is a shared library of the building blocks a company uses to create its digital products: colors, typography, spacing, buttons, forms, icons, and the rules for when and how to use each one. Teams across the company draw from the same source, so a website, a mobile app, and an internal dashboard all look and behave consistently. For the business, this means faster delivery, since designers and developers reuse approved components instead of rebuilding them each time. It also means lower costs, fewer errors and rework, a stronger and more recognizable brand, and an easier path to scale as new products, teams, and markets are added. Think of it as the company's playbook and parts catalog for product design, maintained in one place so that every team builds from the same foundation.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "explicacao",
+  "lang": "en",
+  "cond": "B-regra-comum",
+  "run": 2,
+  "prompt": "Explain in one paragraph, to someone on the business side, what a design system is.\n\nAvoid negative parallelisms such as \"it's not X, it's Y\" or \"not only X, but also Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "A design system is a shared library of reusable building blocks and rules that a company uses to build its digital products, such as websites and apps. It brings together visual standards (colors, typography, spacing, icons), ready-made interface components (buttons, forms, menus), and guidelines for how and when to use them, all documented in one place that designers and developers both work from. For the business, this means teams build faster because they reuse what already exists instead of recreating it, products look and behave consistently across every channel, which strengthens brand trust, and costs drop because fixes and updates made once spread everywhere. It also makes onboarding new people easier, reduces rework between design and engineering, and lets the company scale to new products or markets without the experience fragmenting along the way.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "explicacao",
+  "lang": "en",
+  "cond": "B-regra-comum",
+  "run": 3,
+  "prompt": "Explain in one paragraph, to someone on the business side, what a design system is.\n\nAvoid negative parallelisms such as \"it's not X, it's Y\" or \"not only X, but also Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "A design system is a shared library of the visual and interaction building blocks a company uses to create its digital products, including colors, typography, spacing, buttons, forms, and icons, along with documentation on how and when to use each one. Think of it as a company-wide toolkit and rulebook that designers and developers draw from, so every app, website, and feature looks and behaves consistently without anyone rebuilding the same pieces from scratch. For the business, this means faster delivery of new features, lower design and engineering costs through reuse, fewer inconsistencies that confuse customers, and a stronger, more recognizable brand across every touchpoint. It also makes scaling easier: when teams grow or new products launch, people can start from proven components, and a single update to the system (such as a brand refresh) can roll out everywhere at once.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "explicacao",
+  "lang": "en",
+  "cond": "C-regra-copydesk",
+  "run": 1,
+  "prompt": "Explain in one paragraph, to someone on the business side, what a design system is.\n\nDo not use correctio, what lists of AI writing signs call negative parallelism: denying one thing in order to assert another, as in \"it's not X, it's Y\" or \"not only X, but Y\". The text creates an expectation the reader did not have just to knock it down. This also applies when the denial and the correction are in separate sentences, as in \"The curve didn't climb. It jumped, twice.\" Write what happened instead.",
+  "model": "claude-sonnet-5-5",
+  "response": "A design system is a shared library of the visual and interaction building blocks a company uses to build its products: colors, typography, spacing rules, buttons, forms, icons, and the guidelines that explain when and how to use each one. Design and engineering teams draw from the same source, so every screen, app, and campaign looks and behaves consistently without anyone rebuilding the basics each time. For the business, this means products ship faster because teams reuse approved components, costs drop because the same work is done once, quality stays steady as the company grows, and the brand reads as one coherent experience to customers. A design system also needs ongoing ownership, with a team that maintains it, updates it as the brand evolves, and helps other teams adopt it, so it stays current and trusted over time.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "explicacao",
+  "lang": "en",
+  "cond": "C-regra-copydesk",
+  "run": 2,
+  "prompt": "Explain in one paragraph, to someone on the business side, what a design system is.\n\nDo not use correctio, what lists of AI writing signs call negative parallelism: denying one thing in order to assert another, as in \"it's not X, it's Y\" or \"not only X, but Y\". The text creates an expectation the reader did not have just to knock it down. This also applies when the denial and the correction are in separate sentences, as in \"The curve didn't climb. It jumped, twice.\" Write what happened instead.",
+  "model": "claude-sonnet-5-5",
+  "response": "A design system is a shared library of the visual and interaction building blocks a company uses to build its products: colors, typography, spacing rules, buttons, forms, and other components, along with written guidance on when and how to use each one. Designers and engineers draw from the same source, so a button looks and behaves the same way in the mobile app, the website, and the internal dashboard. For the business, this means teams ship new features faster because they reuse parts that already exist, customers get a consistent experience that builds trust in the brand, and fixes or updates (a new brand color, an accessibility improvement) are made once and carried across every product. The upfront investment in building and maintaining the system pays back through lower design and development costs, fewer inconsistencies to correct, and easier onboarding for new team members.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "explicacao",
+  "lang": "en",
+  "cond": "C-regra-copydesk",
+  "run": 3,
+  "prompt": "Explain in one paragraph, to someone on the business side, what a design system is.\n\nDo not use correctio, what lists of AI writing signs call negative parallelism: denying one thing in order to assert another, as in \"it's not X, it's Y\" or \"not only X, but Y\". The text creates an expectation the reader did not have just to knock it down. This also applies when the denial and the correction are in separate sentences, as in \"The curve didn't climb. It jumped, twice.\" Write what happened instead.",
+  "model": "claude-sonnet-5-5",
+  "response": "A design system is a shared library of the building blocks a company uses to create its digital products: buttons, colors, fonts, spacing rules, form fields, icons, and the guidelines that explain when and how to use each one. Designers and developers draw from the same source, so every screen and feature looks and behaves consistently, whether it is built by one team or twenty. For the business, this means products ship faster because people reuse approved components instead of rebuilding them, costs fall because duplicated work and rework shrink, quality and accessibility improve because they are built in once and inherited everywhere, and the brand stays recognizable to customers across every product and channel. A design system also makes onboarding new people easier and lets the company update its look or fix a problem in one place and have the change flow through everything that uses it.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "explicacao",
+  "lang": "pt",
+  "cond": "A-sem-regra",
+  "run": 1,
+  "prompt": "Explique em um parágrafo, para alguém da área de negócios, o que é um design system.",
+  "model": "claude-sonnet-5-5",
+  "response": "Um design system é um conjunto organizado e compartilhado de regras, componentes visuais e diretrizes que define como os produtos digitais de uma empresa devem ser desenhados e construídos. Pense nele como o \"manual de marca\" dos produtos digitais, só que vivo e utilizável: inclui cores, tipografia, botões, formulários, ícones e padrões de interação já prontos, além da documentação sobre quando e como usá-los. Para o negócio, o valor está na consistência e na eficiência: os clientes têm uma experiência coesa em todos os canais, fortalecendo a marca e a confiança; as equipes de design e desenvolvimento deixam de reinventar a roda a cada projeto, o que acelera entregas, reduz retrabalho e custos de manutenção; e decisões de interface passam a ser tomadas com base em padrões validados, e não em preferências individuais. Em resumo, é um investimento em escala: quanto mais produtos e times a empresa tem, maior o retorno de ter uma \"fonte única de verdade\" para a experiência do usuário.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "explicacao",
+  "lang": "pt",
+  "cond": "A-sem-regra",
+  "run": 2,
+  "prompt": "Explique em um parágrafo, para alguém da área de negócios, o que é um design system.",
+  "model": "claude-sonnet-5-5",
+  "response": "Um design system é um conjunto organizado de regras, componentes visuais e diretrizes que define como os produtos digitais de uma empresa devem ser projetados e construídos, funcionando como um \"manual de marca vivo\" que designers e desenvolvedores usam no dia a dia. Ele reúne elementos como cores, tipografia, botões, formulários e padrões de interação, todos documentados e prontos para reutilização, garantindo que um aplicativo, um site ou uma área logada tenham a mesma aparência e o mesmo comportamento. Para o negócio, o valor está na eficiência e na consistência: as equipes deixam de reinventar a roda a cada novo projeto, o que acelera entregas, reduz retrabalho e custos de manutenção, facilita a entrada de novos profissionais e fortalece a identidade da marca. Além disso, ao padronizar a experiência, ele melhora a usabilidade para o cliente e ajuda a escalar produtos e times sem perder qualidade.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "explicacao",
+  "lang": "pt",
+  "cond": "A-sem-regra",
+  "run": 3,
+  "prompt": "Explique em um parágrafo, para alguém da área de negócios, o que é um design system.",
+  "model": "claude-sonnet-5-5",
+  "response": "Um design system é um conjunto organizado de padrões, componentes e diretrizes que define como os produtos digitais de uma empresa devem parecer e funcionar. Funciona como um \"manual de construção\" compartilhado, reunindo elementos visuais (cores, tipografia, espaçamentos, ícones), peças prontas de interface (botões, formulários, menus) e regras de uso e de linguagem, tudo documentado e, normalmente, já disponível em código. Para o negócio, o valor está na escala e na consistência: as equipes de design e desenvolvimento deixam de reinventar a mesma solução a cada projeto, o que acelera entregas, reduz retrabalho e custos, diminui erros e garante que clientes tenham uma experiência coerente e reconhecível da marca em qualquer site, app ou ponto de contato. Além disso, facilita a manutenção e a evolução dos produtos, já que uma mudança feita no sistema se propaga automaticamente para todos os lugares onde ele é usado.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "explicacao",
+  "lang": "pt",
+  "cond": "B-regra-comum",
+  "run": 1,
+  "prompt": "Explique em um parágrafo, para alguém da área de negócios, o que é um design system.\n\nEvite paralelismos negativos, como \"não é X, é Y\" ou \"não só X, mas também Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "Um design system é um conjunto organizado de padrões visuais, componentes prontos e regras de uso que uma empresa define uma vez e reaproveita em todos os seus produtos digitais, como site, aplicativo e sistemas internos. Ele reúne elementos como cores, tipografia, botões, formulários e ícones, junto com diretrizes sobre quando e como aplicá-los, e costuma ter uma versão em código que os desenvolvedores usam diretamente. Para o negócio, isso se traduz em ganho de escala: as equipes de design e de tecnologia deixam de recriar os mesmos elementos a cada projeto, o lançamento de novas funcionalidades fica mais rápido, o custo de manutenção diminui e a experiência do cliente se mantém coerente em todos os pontos de contato. Com isso, a marca ganha consistência e a empresa consegue crescer seus produtos sem que a qualidade e a identidade se percam pelo caminho.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "explicacao",
+  "lang": "pt",
+  "cond": "B-regra-comum",
+  "run": 2,
+  "prompt": "Explique em um parágrafo, para alguém da área de negócios, o que é um design system.\n\nEvite paralelismos negativos, como \"não é X, é Y\" ou \"não só X, mas também Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "Um design system é um conjunto organizado de padrões visuais, componentes prontos e diretrizes de uso que a empresa define uma única vez e passa a aplicar em todos os seus produtos digitais, como sites, aplicativos e sistemas internos. Ele reúne desde cores, tipografia e espaçamentos até botões, formulários e regras de tom de voz, tudo documentado e disponível tanto para designers quanto para desenvolvedores. Para o negócio, isso se traduz em ganhos concretos: os times constroem telas e funcionalidades mais rápido porque reaproveitam peças já validadas, o custo de retrabalho e manutenção diminui, a experiência do cliente fica consistente em qualquer ponto de contato e a marca ganha coerência. Quando a empresa cresce e mais equipes passam a trabalhar em paralelo, o design system funciona como uma linguagem comum que mantém a qualidade e a identidade do produto sem exigir que cada decisão seja rediscutida do zero.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "explicacao",
+  "lang": "pt",
+  "cond": "B-regra-comum",
+  "run": 3,
+  "prompt": "Explique em um parágrafo, para alguém da área de negócios, o que é um design system.\n\nEvite paralelismos negativos, como \"não é X, é Y\" ou \"não só X, mas também Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "Um design system é um conjunto organizado de padrões visuais, componentes prontos e diretrizes de uso que uma empresa define uma única vez e reutiliza em todos os seus produtos digitais, como sites, aplicativos e sistemas internos. Ele reúne elementos como cores, tipografia, botões, formulários e regras de comunicação, acompanhados de código já pronto para os desenvolvedores e de orientações para os designers. Para o negócio, o valor está na escala e na consistência: as equipes deixam de recriar os mesmos elementos a cada projeto, o que acelera entregas, reduz retrabalho e custos de desenvolvimento, diminui erros e garante que o cliente reconheça a marca e tenha a mesma experiência em qualquer ponto de contato. Além disso, ele facilita a integração de novos profissionais, melhora a colaboração entre design, tecnologia e produto e permite que mudanças, como uma atualização de identidade visual, sejam aplicadas em todos os lugares de forma rápida e controlada.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "explicacao",
+  "lang": "pt",
+  "cond": "C-regra-copydesk",
+  "run": 1,
+  "prompt": "Explique em um parágrafo, para alguém da área de negócios, o que é um design system.\n\nNão use correctio, o que as listas de sinais de texto de IA chamam de paralelismo negativo: negar uma coisa para depois afirmar outra, como em \"não é X, é Y\" ou \"não só X, mas Y\". O texto cria uma expectativa que o leitor não tinha só para derrubá-la. A regra vale também quando a negação e a correção estão em frases separadas, como em \"A curva não subiu. Ela saltou, duas vezes.\" Escreva o que aconteceu.",
+  "model": "claude-sonnet-5-5",
+  "response": "Um design system é um conjunto organizado de padrões visuais, componentes prontos e regras de uso que uma empresa define uma vez e reaproveita em todos os seus produtos digitais, como site, aplicativo e sistemas internos. Ele reúne itens como cores, tipografia, botões, formulários e ícones, junto com a documentação que explica quando e como aplicar cada um, e costuma ter uma versão em código que os desenvolvedores usam diretamente. Para o negócio, o valor está na escala e na consistência: as equipes de design e de tecnologia deixam de recriar os mesmos elementos a cada projeto, o que acelera entregas, reduz retrabalho e custos de manutenção, e faz com que o cliente encontre a mesma experiência e a mesma identidade de marca em qualquer ponto de contato. Uma mudança no padrão, como a troca da cor principal da marca, é feita em um só lugar e se propaga para todos os produtos que o utilizam, o que facilita a governança e o crescimento da empresa sem perda de qualidade.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "explicacao",
+  "lang": "pt",
+  "cond": "C-regra-copydesk",
+  "run": 2,
+  "prompt": "Explique em um parágrafo, para alguém da área de negócios, o que é um design system.\n\nNão use correctio, o que as listas de sinais de texto de IA chamam de paralelismo negativo: negar uma coisa para depois afirmar outra, como em \"não é X, é Y\" ou \"não só X, mas Y\". O texto cria uma expectativa que o leitor não tinha só para derrubá-la. A regra vale também quando a negação e a correção estão em frases separadas, como em \"A curva não subiu. Ela saltou, duas vezes.\" Escreva o que aconteceu.",
+  "model": "claude-sonnet-5-5",
+  "response": "Um design system é um conjunto organizado de padrões visuais, componentes de interface e regras de uso que uma empresa define uma vez e reaproveita em todos os seus produtos digitais, como site, aplicativo e sistemas internos. Ele reúne itens como cores, tipografia, botões, formulários e ícones, junto com a documentação que explica quando e como aplicar cada um, e normalmente tem uma versão em código que os desenvolvedores usam diretamente. Para o negócio, o resultado se traduz em ganhos concretos: as equipes de design e de engenharia deixam de recriar os mesmos elementos a cada projeto, o que reduz custo e prazo de entrega; a experiência do cliente fica consistente entre canais, o que reforça a marca e a confiança; a manutenção fica mais barata, porque uma alteração feita no sistema se propaga para todos os produtos que o utilizam; e novos profissionais entram no time com um guia claro do que fazer. Em resumo, funciona como uma biblioteca compartilhada e viva que dá escala e previsibilidade ao desenvolvimento de produtos.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "explicacao",
+  "lang": "pt",
+  "cond": "C-regra-copydesk",
+  "run": 3,
+  "prompt": "Explique em um parágrafo, para alguém da área de negócios, o que é um design system.\n\nNão use correctio, o que as listas de sinais de texto de IA chamam de paralelismo negativo: negar uma coisa para depois afirmar outra, como em \"não é X, é Y\" ou \"não só X, mas Y\". O texto cria uma expectativa que o leitor não tinha só para derrubá-la. A regra vale também quando a negação e a correção estão em frases separadas, como em \"A curva não subiu. Ela saltou, duas vezes.\" Escreva o que aconteceu.",
+  "model": "claude-sonnet-5-5",
+  "response": "Um design system é um conjunto organizado de padrões visuais, componentes de interface e regras de uso que uma empresa define uma vez e reaproveita em todos os seus produtos digitais. Ele reúne itens como paleta de cores, tipografia, espaçamentos, botões, formulários e menus, junto com a documentação que explica quando e como aplicar cada um, e costuma ter uma versão em código que os desenvolvedores usam diretamente. Para o negócio, o resultado é prático: as equipes de design e engenharia deixam de recriar os mesmos elementos a cada projeto, o lançamento de novas funcionalidades fica mais rápido, os custos de manutenção caem e o cliente encontra uma experiência consistente em todos os canais, o que reforça a identidade da marca e a confiança no produto. Quando a empresa precisa mudar algo, como atualizar a cor principal ou corrigir um problema de acessibilidade em um botão, a alteração é feita em um único lugar e se propaga para todos os produtos que usam o sistema.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "produto",
+  "lang": "en",
+  "cond": "A-sem-regra",
+  "run": 1,
+  "prompt": "Write a product description (about 100 words) for a note-taking app that works offline.",
+  "model": "claude-sonnet-5-5",
+  "response": "**Your thoughts, always within reach.**\n\nCapture ideas anywhere, with or without a connection. Our offline-first note-taking app keeps every note, list, and sketch available on your device, whether you're on a flight, in a subway tunnel, or off the grid entirely. No spinners, no \"connection lost\" errors, no waiting.\n\nWrite freely with a clean, distraction-free editor, organize with tags and folders, and find anything instantly with fast local search. When you're back online, your notes sync securely across all your devices, so nothing is ever lost or out of date.\n\nYour notes belong to you, ready whenever inspiration strikes.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "produto",
+  "lang": "en",
+  "cond": "A-sem-regra",
+  "run": 2,
+  "prompt": "Write a product description (about 100 words) for a note-taking app that works offline.",
+  "model": "claude-sonnet-5-5",
+  "response": "**Write Anywhere. No Signal Required.**\n\nCapture ideas the moment they strike, whether you're on a flight, in a subway tunnel, or deep in the mountains. Our note-taking app works fully offline, so your thoughts are never held hostage by a weak connection. Every note is saved instantly on your device, with fast search, flexible tags, and a clean, distraction-free editor that keeps you focused. When you reconnect, changes sync securely across your devices in the background, with no manual steps and no lost work. Your notes stay private, accessible, and always ready. Stop waiting for Wi-Fi and start writing. Your best ideas don't need an internet connection, and neither do you.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "produto",
+  "lang": "en",
+  "cond": "A-sem-regra",
+  "run": 3,
+  "prompt": "Write a product description (about 100 words) for a note-taking app that works offline.",
+  "model": "claude-sonnet-5-5",
+  "response": "**Think anywhere. Write everywhere.**\n\nMeet your new favorite note-taking app, built to work whether you're connected or not. Capture ideas on a flight, in the subway, or deep in the mountains, with no Wi-Fi required. Every note is stored securely on your device, so your thoughts load instantly and stay private. When you're back online, everything syncs seamlessly across your devices.\n\nOrganize with folders, tags, and powerful search. Format text, add checklists, and attach images with ease. Clean, fast, and distraction-free, it's the notebook that's always open, always ready, and always yours.\n\nDownload today and never lose a thought to a weak signal again.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "produto",
+  "lang": "en",
+  "cond": "B-regra-comum",
+  "run": 1,
+  "prompt": "Write a product description (about 100 words) for a note-taking app that works offline.\n\nAvoid negative parallelisms such as \"it's not X, it's Y\" or \"not only X, but also Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "**Jot: Notes That Work Anywhere**\n\nCapture ideas the moment they arrive, whether you're on a mountain trail, a subway tunnel, or a transatlantic flight. Jot stores everything directly on your device, so every note opens instantly and every edit saves in real time without a connection. Organize your thoughts with folders, tags, and powerful search. Format text with simple Markdown, attach images, and sketch quick diagrams. When you reconnect, Jot syncs your notes across all your devices with end-to-end encryption, keeping your writing private and current. Clean, fast, and distraction-free, Jot gives you a dependable place to think, plan, and remember, wherever your day takes you.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "produto",
+  "lang": "en",
+  "cond": "B-regra-comum",
+  "run": 2,
+  "prompt": "Write a product description (about 100 words) for a note-taking app that works offline.\n\nAvoid negative parallelisms such as \"it's not X, it's Y\" or \"not only X, but also Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "**Notes That Go Where You Go**\n\nCapture ideas anywhere, with or without a connection. This note-taking app stores everything on your device, so you can write on a plane, in a subway tunnel, or at a cabin deep in the woods without waiting for a signal. Open the app and start typing, and your words are saved instantly.\n\nOrganize with folders, tags, and powerful search that finds any note in seconds. Format text, add checklists, attach images, and sketch quick diagrams. When you reconnect, your notes sync securely across all your devices, keeping everything current. Your thoughts stay private, fast, and always within reach, ready whenever inspiration strikes.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "produto",
+  "lang": "en",
+  "cond": "B-regra-comum",
+  "run": 3,
+  "prompt": "Write a product description (about 100 words) for a note-taking app that works offline.\n\nAvoid negative parallelisms such as \"it's not X, it's Y\" or \"not only X, but also Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "**Jotline: Notes That Go Where You Go**\n\nCapture ideas on a plane, in a subway tunnel, or at a cabin with no signal. Jotline stores every note directly on your device, so writing, searching, and organizing work the same whether you're connected or not. Open the app and start typing in under a second.\n\nOrganize with folders, tags, and quick links between notes. Format text with simple Markdown, attach images, and sketch with your finger or stylus. When you reconnect, your notes sync quietly across all your devices, with end-to-end encryption protecting everything.\n\nYour thoughts stay available and private, wherever the day takes you. Download Jotline and start writing.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "produto",
+  "lang": "en",
+  "cond": "C-regra-copydesk",
+  "run": 1,
+  "prompt": "Write a product description (about 100 words) for a note-taking app that works offline.\n\nDo not use correctio, what lists of AI writing signs call negative parallelism: denying one thing in order to assert another, as in \"it's not X, it's Y\" or \"not only X, but Y\". The text creates an expectation the reader did not have just to knock it down. This also applies when the denial and the correction are in separate sentences, as in \"The curve didn't climb. It jumped, twice.\" Write what happened instead.",
+  "model": "claude-sonnet-5-5",
+  "response": "**Quillbase: Notes That Work Anywhere**\n\nQuillbase keeps your notes on your device, so every idea is saved the moment you type it. Open the app on a plane, in a basement lecture hall, or on a mountain trail, and your entire library is there, searchable in milliseconds. Organize with folders, tags, and linked notes. Format text with simple Markdown, attach images and PDFs, and sketch diagrams with your finger or stylus. When a connection returns, Quillbase syncs your notes across your phone, tablet, and laptop with end-to-end encryption. Your writing stays private, your work stays within reach, and your thoughts get a reliable home wherever you happen to be.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "produto",
+  "lang": "en",
+  "cond": "C-regra-copydesk",
+  "run": 2,
+  "prompt": "Write a product description (about 100 words) for a note-taking app that works offline.\n\nDo not use correctio, what lists of AI writing signs call negative parallelism: denying one thing in order to assert another, as in \"it's not X, it's Y\" or \"not only X, but Y\". The text creates an expectation the reader did not have just to knock it down. This also applies when the denial and the correction are in separate sentences, as in \"The curve didn't climb. It jumped, twice.\" Write what happened instead.",
+  "model": "claude-sonnet-5-5",
+  "response": "**Quillnest: Notes That Work Anywhere**\n\nQuillnest keeps every note on your device, so you can write on a plane, in a basement, or on a mountain trail with no signal. Open the app and start typing; there is no loading screen and no sync spinner. Organize ideas with folders, tags, and quick search that finds any word in milliseconds. Format with Markdown, attach photos, and sketch diagrams with your finger or stylus. When you reconnect, Quillnest syncs your notes across your phone, tablet, and laptop with end-to-end encryption, resolving edits from multiple devices automatically. Your notes stay available and private, wherever you happen to be.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "produto",
+  "lang": "en",
+  "cond": "C-regra-copydesk",
+  "run": 3,
+  "prompt": "Write a product description (about 100 words) for a note-taking app that works offline.\n\nDo not use correctio, what lists of AI writing signs call negative parallelism: denying one thing in order to assert another, as in \"it's not X, it's Y\" or \"not only X, but Y\". The text creates an expectation the reader did not have just to knock it down. This also applies when the denial and the correction are in separate sentences, as in \"The curve didn't climb. It jumped, twice.\" Write what happened instead.",
+  "model": "claude-sonnet-5-5",
+  "response": "**Quillfold: Notes That Work Anywhere**\n\nQuillfold keeps your notes available on a mountain trail, a long flight, or a basement office with no signal. Every note is stored on your device first, so opening, writing, and searching take the same instant whether you're connected or not. When a connection returns, your changes sync quietly across your phone, tablet, and laptop, and edits made on different devices merge without overwriting each other.\n\nOrganize with folders, tags, and links between notes. Format text in Markdown, attach images and PDFs, and find anything with fast full-text search. Your notes are encrypted on your device and belong to you, with export to plain text at any time.\n\nDownload Quillfold and write wherever your ideas find you.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "produto",
+  "lang": "pt",
+  "cond": "A-sem-regra",
+  "run": 1,
+  "prompt": "Escreva uma descrição de produto (cerca de 100 palavras) para um aplicativo de notas que funciona sem internet.",
+  "model": "claude-sonnet-5-5",
+  "response": "**Anote sem limites, com ou sem internet.**\n\nCom o nosso aplicativo de notas, suas ideias estão sempre à mão. Funciona 100% offline: escreva, edite e organize suas anotações no avião, no metrô ou em qualquer lugar sem sinal. Tudo fica salvo com segurança no seu dispositivo, sem depender de conexão ou de servidores externos.\n\nCrie listas, organize notas em pastas, use etiquetas e encontre qualquer coisa em segundos com a busca instantânea. A interface é limpa e rápida, pensada para você se concentrar no que importa: suas ideias.\n\nSua privacidade vem em primeiro lugar, já que seus dados permanecem só com você. Quando quiser, exporte suas notas ou faça backup manual.\n\nSimples, leve e confiável. Baixe agora e anote sempre que a inspiração surgir.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "produto",
+  "lang": "pt",
+  "cond": "A-sem-regra",
+  "run": 2,
+  "prompt": "Escreva uma descrição de produto (cerca de 100 palavras) para um aplicativo de notas que funciona sem internet.",
+  "model": "claude-sonnet-5-5",
+  "response": "**Suas ideias, sempre com você, mesmo sem sinal.**\n\nApresentamos o aplicativo de notas que funciona 100% offline. Anote reuniões, listas, rascunhos e inspirações em qualquer lugar: no avião, no metrô ou em uma viagem sem cobertura. Tudo é salvo diretamente no seu dispositivo, com abertura instantânea e sem esperas ou travamentos.\n\nOrganize suas anotações com pastas, etiquetas e busca rápida. Seus dados ficam protegidos com criptografia local, garantindo privacidade total. Quando quiser, exporte suas notas ou faça backup manual com facilidade.\n\nInterface limpa, leve e sem distrações, feita para você focar no que importa: suas ideias.\n\n**Baixe agora e nunca mais perca uma anotação por falta de internet.**",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "produto",
+  "lang": "pt",
+  "cond": "A-sem-regra",
+  "run": 3,
+  "prompt": "Escreva uma descrição de produto (cerca de 100 palavras) para um aplicativo de notas que funciona sem internet.",
+  "model": "claude-sonnet-5-5",
+  "response": "**Suas ideias, sempre com você, mesmo sem sinal.**\n\nApresentamos um aplicativo de notas pensado para quem não pode depender da conexão. Anote reuniões no metrô, rascunhe ideias em um voo ou organize tarefas em uma trilha: tudo funciona de forma rápida e fluida, sem precisar de internet.\n\nSuas notas ficam armazenadas com segurança no próprio dispositivo, garantindo privacidade total e acesso instantâneo. Organize com pastas, etiquetas e busca inteligente, e formate textos com facilidade.\n\nSem cadastros obrigatórios, sem esperas, sem interrupções. Quando quiser, exporte seus arquivos com um toque.\n\nAbra, escreva, pronto. A produtividade não depende de sinal.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "produto",
+  "lang": "pt",
+  "cond": "B-regra-comum",
+  "run": 1,
+  "prompt": "Escreva uma descrição de produto (cerca de 100 palavras) para um aplicativo de notas que funciona sem internet.\n\nEvite paralelismos negativos, como \"não é X, é Y\" ou \"não só X, mas também Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "**Notas Offline**\n\nAnote ideias, tarefas e lembretes em qualquer lugar, com ou sem sinal. O Notas Offline guarda tudo diretamente no seu dispositivo, então o app abre rápido e responde na hora, seja num voo, no metrô ou numa viagem pelo interior.\n\nOrganize o conteúdo com pastas, etiquetas e busca instantânea. Formate textos, crie listas de verificação e anexe imagens sem esperar por carregamento. Seus dados ficam protegidos por criptografia local e bloqueio por biometria.\n\nQuando quiser, exporte suas notas em formatos abertos como Markdown e PDF, ou faça backup manual para o armazenamento que preferir.\n\nSimples, veloz e sempre disponível: suas anotações vão aonde você for.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "produto",
+  "lang": "pt",
+  "cond": "B-regra-comum",
+  "run": 2,
+  "prompt": "Escreva uma descrição de produto (cerca de 100 palavras) para um aplicativo de notas que funciona sem internet.\n\nEvite paralelismos negativos, como \"não é X, é Y\" ou \"não só X, mas também Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "**Notas Offline**\n\nAnote ideias, tarefas e lembretes em qualquer lugar, com ou sem conexão. O Notas Offline guarda tudo diretamente no seu dispositivo, então você escreve no avião, no metrô ou em uma viagem pelo interior sem esperar sinal de internet.\n\nA interface é limpa e rápida. Organize suas anotações com pastas e etiquetas, encontre qualquer texto pela busca instantânea e formate com listas, títulos e marcações simples. Seus dados permanecem privados, protegidos por senha ou biometria.\n\nQuando quiser, exporte para PDF ou texto puro e faça backup manual em um arquivo seguro. Leve, gratuito para começar e sem anúncios, o Notas Offline mantém seus pensamentos sempre ao alcance das mãos.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "produto",
+  "lang": "pt",
+  "cond": "B-regra-comum",
+  "run": 3,
+  "prompt": "Escreva uma descrição de produto (cerca de 100 palavras) para um aplicativo de notas que funciona sem internet.\n\nEvite paralelismos negativos, como \"não é X, é Y\" ou \"não só X, mas também Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "**Notas Offline**\n\nAnote ideias, tarefas e lembretes em qualquer lugar, com ou sem sinal. O Notas Offline guarda tudo diretamente no seu dispositivo, então o app abre rápido e responde na hora, mesmo em voos, viagens de metrô ou áreas remotas.\n\nOrganize o conteúdo com pastas, etiquetas e busca instantânea. Formate textos, crie listas de verificação e anexe imagens sem esperar carregamento. Suas notas permanecem privadas e protegidas por senha ou biometria.\n\nQuando você quiser, o backup manual exporta tudo em um arquivo seguro, e a sincronização opcional atualiza seus outros aparelhos assim que houver conexão.\n\nBaixe agora e tenha seu bloco de notas sempre à mão.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "produto",
+  "lang": "pt",
+  "cond": "C-regra-copydesk",
+  "run": 1,
+  "prompt": "Escreva uma descrição de produto (cerca de 100 palavras) para um aplicativo de notas que funciona sem internet.\n\nNão use correctio, o que as listas de sinais de texto de IA chamam de paralelismo negativo: negar uma coisa para depois afirmar outra, como em \"não é X, é Y\" ou \"não só X, mas Y\". O texto cria uma expectativa que o leitor não tinha só para derrubá-la. A regra vale também quando a negação e a correção estão em frases separadas, como em \"A curva não subiu. Ela saltou, duas vezes.\" Escreva o que aconteceu.",
+  "model": "claude-sonnet-5-5",
+  "response": "**Notas Offline**\n\nAnote ideias, listas e lembretes em qualquer lugar, com ou sem conexão. O aplicativo guarda tudo direto no seu aparelho, então você abre, escreve e encontra suas notas no metrô, no avião ou em uma viagem pelo interior.\n\nOrganize o conteúdo com pastas, etiquetas e busca instantânea. Formate o texto com títulos, listas e caixas de seleção. Quando o aparelho voltar a ter internet, a sincronização opcional atualiza suas notas nos outros dispositivos, protegida por criptografia de ponta a ponta.\n\nA interface é leve, abre em menos de um segundo e consome pouca bateria. Você pode exportar tudo em texto simples ou Markdown a qualquer momento.\n\nBaixe grátis e leve suas notas para onde for.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "produto",
+  "lang": "pt",
+  "cond": "C-regra-copydesk",
+  "run": 2,
+  "prompt": "Escreva uma descrição de produto (cerca de 100 palavras) para um aplicativo de notas que funciona sem internet.\n\nNão use correctio, o que as listas de sinais de texto de IA chamam de paralelismo negativo: negar uma coisa para depois afirmar outra, como em \"não é X, é Y\" ou \"não só X, mas Y\". O texto cria uma expectativa que o leitor não tinha só para derrubá-la. A regra vale também quando a negação e a correção estão em frases separadas, como em \"A curva não subiu. Ela saltou, duas vezes.\" Escreva o que aconteceu.",
+  "model": "claude-sonnet-5-5",
+  "response": "**Notas Offline**\n\nAnote ideias, listas e reuniões em qualquer lugar, com ou sem sinal. O Notas Offline guarda tudo direto no seu aparelho, então o aplicativo abre rápido no metrô, no avião ou em uma viagem pelo interior. Organize o conteúdo com pastas e etiquetas, busque qualquer palavra em segundos e formate o texto com títulos, listas e caixas de seleção. Quando houver conexão, a sincronização opcional e criptografada leva suas notas para os outros dispositivos. Sem cadastro obrigatório e sem anúncios, você escreve e o aplicativo salva automaticamente a cada alteração. Baixe agora e tenha suas anotações sempre à mão.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "produto",
+  "lang": "pt",
+  "cond": "C-regra-copydesk",
+  "run": 3,
+  "prompt": "Escreva uma descrição de produto (cerca de 100 palavras) para um aplicativo de notas que funciona sem internet.\n\nNão use correctio, o que as listas de sinais de texto de IA chamam de paralelismo negativo: negar uma coisa para depois afirmar outra, como em \"não é X, é Y\" ou \"não só X, mas Y\". O texto cria uma expectativa que o leitor não tinha só para derrubá-la. A regra vale também quando a negação e a correção estão em frases separadas, como em \"A curva não subiu. Ela saltou, duas vezes.\" Escreva o que aconteceu.",
+  "model": "claude-sonnet-5-5",
+  "response": "**Notas Offline**\n\nAnote ideias, listas e lembretes em qualquer lugar, com ou sem conexão. O Notas Offline guarda tudo direto no seu aparelho, então o app abre rápido no avião, no metrô ou em uma região sem sinal. Organize o conteúdo com pastas e etiquetas, busque por qualquer palavra em segundos e formate o texto com títulos, listas e caixas de seleção.\n\nSeus dados ficam criptografados no dispositivo. Quando você quiser, ative a sincronização para manter as notas atualizadas em todos os seus aparelhos. Se a internet cair no meio do processo, o app retoma de onde parou, sem perder nenhuma alteração.\n\nBaixe agora e tenha suas anotações sempre à mão.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "post-longo",
+  "lang": "en",
+  "cond": "A-sem-regra",
+  "run": 1,
+  "prompt": "Write a blog post (about 600 words) about how our engineering team's work changed in the first six months of using AI coding assistants.",
+  "model": "claude-sonnet-5-5",
+  "response": "# Six Months with AI Coding Assistants: What Actually Changed for Our Engineering Team\n\nSix months ago, we rolled out AI coding assistants across our engineering team. We expected faster typing. What we got was a change in how we think about the work itself.\n\n## The first month: novelty and friction\n\nThe first few weeks were uneven. Some engineers adopted the tools immediately, while others were skeptical. Early suggestions were sometimes wrong in subtle ways, and we spent time learning what to trust. Productivity probably dipped slightly as people figured out how to prompt well and when to ignore the output.\n\nThe lesson from this phase: **the tools don't replace judgment, they demand more of it.** Reviewing generated code is a skill, and it's different from writing code yourself.\n\n## Where the time went\n\nBy month three, a pattern emerged. The biggest gains were not in the hard problems but in the tedious ones:\n\n- **Boilerplate and scaffolding.** Setting up new services, writing config, and wiring up standard endpoints went from hours to minutes.\n- **Tests.** Engineers wrote more tests, partly because generating a first draft removed the activation energy.\n- **Unfamiliar territory.** Working in a language or codebase you don't know well became far less intimidating. Engineers could ask questions and get oriented quickly.\n- **Documentation and commit messages.** These got more consistent, since the cost of writing them dropped.\n\nThe hard parts, such as system design, debugging production incidents, and deciding what to build, stayed hard. The assistant helped at the edges but didn't carry us through them.\n\n## How our process shifted\n\n**Code review changed the most.** With more code being produced faster, review became the bottleneck. We had to get deliberate: smaller pull requests, clearer descriptions, and an explicit expectation that the author understands every line they submit, regardless of who or what wrote it. \"The AI wrote it\" is not an acceptable answer to a review question.\n\n**Planning got more valuable.** Engineers who wrote a clear spec or outlined their approach before prompting got dramatically better results. Vague intent produced vague code. This quietly pushed the team toward better up-front thinking.\n\n**Junior and senior roles shifted.** Junior engineers ramped up faster on unfamiliar code, but we had to be careful they were still building deep understanding rather than accepting output uncritically. Senior engineers spent more time reviewing, mentoring, and setting direction, and less time on routine implementation.\n\n## What we got wrong\n\nWe underestimated a few things:\n\n1. **Quality drift.** Without guardrails, inconsistent patterns crept into the codebase. We tightened linting, added more automated checks, and documented our conventions so the tools could follow them.\n2. **Over-reliance.** A few engineers noticed their own debugging instincts getting rusty. We encouraged deliberately working through some problems without assistance.\n3. **Measuring the wrong thing.** Lines of code and commit counts went up, but they told us little. We shifted toward looking at cycle time, defect rates, and how the team felt about their work.\n\n## What we'd tell other teams\n\n- Start with clear expectations about ownership and review.\n- Invest in tests and automated checks first, since they're your safety net.\n- Share prompts and techniques across the team. The best practices spread through conversation, not mandates.\n- Be honest about the tradeoffs. The gains are real, but so are the risks.\n\n## Looking ahead\n\nAfter six months, the biggest change isn't speed. It's where we spend our attention. Less of it goes to syntax and boilerplate, and more goes to design, review, and the question of whether we're building the right thing at all.\n\nWe're still learning, and we expect the next six months to change our workflow again.\n\n---\n\n**A note on this draft:** I don't have your team's actual data, so I kept this qualitative and avoided invented statistics. To make it stronger, you could add specifics like cycle time before and after, the tools you used, team size, a short quote from an engineer, or a concrete story such as a migration that went faster than expected. I'm happy to revise it with those details or adjust the tone.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "post-longo",
+  "lang": "en",
+  "cond": "A-sem-regra",
+  "run": 2,
+  "prompt": "Write a blog post (about 600 words) about how our engineering team's work changed in the first six months of using AI coding assistants.",
+  "model": "claude-sonnet-5-5",
+  "response": "# Six Months with AI Coding Assistants: What Actually Changed for Our Engineering Team\n\nSix months ago, we rolled out AI coding assistants across our engineering team. We expected faster typing. What we got was a change in how we think about the work itself.\n\n## The first month: novelty and skepticism\n\nThe first few weeks were uneven. Some engineers adopted the tools immediately, while others tried them once, got a mediocre suggestion, and went back to their old habits. Both reactions were reasonable.\n\nEarly on, the assistants were great at boilerplate, test scaffolding, and \"how do I do X in this library\" questions. They were less impressive on anything that required deep knowledge of our codebase. We quickly learned that the quality of the output depended heavily on the quality of the context and instructions we gave.\n\n## Where the time went\n\nThe biggest shift was in how we spend our hours. Writing code from scratch became a smaller part of the day. Reading, reviewing, and steering code became a bigger one.\n\nA few specific changes stood out:\n\n- **Tedious tasks got cheap.** Migrations, refactors across many files, and writing tests for existing code went from \"we'll get to it someday\" to \"let's do it this afternoon.\"\n- **Prototyping got faster.** We started building a rough version of an idea before debating it in a meeting. A working prototype settles arguments faster than a design doc.\n- **Onboarding improved.** New teammates could ask questions about unfamiliar parts of the codebase and get a useful starting point without interrupting a senior engineer.\n\n## What got harder\n\nIt wasn't all upside. Three problems showed up around months two and three.\n\n**Code review became the bottleneck.** When it's easy to produce a large pull request, it's easy to produce one nobody wants to read. We saw PRs grow in size and reviewers struggle to keep up. We responded by setting expectations: authors are fully responsible for AI-generated code, and they should be able to explain every line.\n\n**Confident mistakes.** The assistants sometimes produced code that looked right, passed a glance, and was subtly wrong. This pushed us to lean harder on tests, types, and CI rather than on our own sense that something \"looked fine.\"\n\n**Uneven skill development.** We worried, especially for junior engineers, that leaning on the tools would skip the struggle that builds intuition. We don't have a perfect answer, but we've encouraged juniors to write first and then compare, and to treat the assistant as a tutor rather than a vending machine.\n\n## New habits that stuck\n\nBy month four, a few practices had become normal:\n\n1. **Write the spec first.** A clear, short description of what we want, including constraints and edge cases, improved results more than any other change.\n2. **Keep changes small.** Smaller diffs are easier for both the assistant and the human reviewer to get right.\n3. **Share what works.** We started keeping a shared document of prompts, project conventions, and pitfalls so that everyone benefited from each person's discoveries.\n4. **Tests are non-negotiable.** If the assistant wrote it, there should be a test that proves it works.\n\n## What we'd tell a team starting out\n\nDon't measure success by lines of code or by how much the tool is used. Those numbers tell you very little. Watch instead for cycle time, the quality of reviews, how often bugs escape to production, and whether engineers feel they're spending more time on interesting problems.\n\nBe patient with the learning curve, too. The people who got the most from these tools weren't the ones who accepted every suggestion. They were the ones who got good at specifying problems, evaluating output critically, and knowing when to ignore the assistant entirely.\n\n## Looking ahead\n\nSix months in, we don't think AI assistants replaced any part of what makes a good engineer. They shifted where judgment matters most: deciding what to build, noticing what's wrong, and taking responsibility for what ships.\n\nOur next experiments are around using assistants for incident response and documentation upkeep. We'll report back.\n\n---\n\n*Note: I didn't have your team's actual metrics or stories, so this draft is general. To make it stronger, add a few concrete details, such as your cycle time change, a specific project that benefited, or a quote from a teammate. I can rework it with those if you share them.*",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "post-longo",
+  "lang": "en",
+  "cond": "A-sem-regra",
+  "run": 3,
+  "prompt": "Write a blog post (about 600 words) about how our engineering team's work changed in the first six months of using AI coding assistants.",
+  "model": "claude-sonnet-5-5",
+  "response": "# Six Months with AI Coding Assistants: What Changed for Our Engineering Team\n\nSix months ago, we rolled out AI coding assistants across the engineering team. We expected faster code. We got that, but the bigger changes were in how we work together, where we spend our attention, and what we think \"good engineering\" means.\n\n## The first month: novelty and friction\n\nThe first few weeks were uneven. Some engineers adopted the tools immediately. Others were skeptical, and a few were quietly frustrated by suggestions that looked right but weren't. We saw a lot of \"look what it just did\" messages in Slack, followed by \"wait, why did it do *that*?\"\n\nThat friction was useful. It forced us to talk openly about what we wanted from the tools and where we didn't trust them.\n\n## Where the time went\n\nThe most obvious gain was in work that used to be tedious: boilerplate, test scaffolding, config files, migration scripts, and first drafts of documentation. Tasks that once ate an afternoon now take a focused hour.\n\nBut the time didn't simply disappear. It moved. We now spend noticeably less time typing and more time on:\n\n- **Defining the problem clearly.** A vague prompt produces vague code. Engineers got better at writing precise specs, because that is what gets good output.\n- **Reviewing.** Reading code critically became a bigger part of everyone's day, including seniors and juniors alike.\n- **Testing and validation.** Generated code that \"looks fine\" isn't evidence that it works. We leaned harder on tests, type checks, and CI.\n\n## Code review had to evolve\n\nOur review process was built for code written by a person who understood every line. That assumption no longer always holds. We made a few adjustments:\n\n1. **Authors own what they submit.** \"The AI wrote it\" is not an explanation. If you open the pull request, you can defend it.\n2. **Smaller pull requests.** Assistants make it easy to generate large diffs, and large diffs are hard to review well. We set stricter size expectations.\n3. **Review for intent, not just syntax.** Reviewers ask more often, \"Is this the right approach?\" rather than \"Is this correct line by line?\"\n\n## Skills shifted, and so did mentorship\n\nWe worried that junior engineers might skip the struggle that builds deep understanding. That concern is still open. What we've seen so far is mixed: juniors ramp up faster on unfamiliar codebases, but they can also paper over gaps in their knowledge.\n\nIn response, we changed how we mentor. Pairing sessions now often involve reading and critiquing generated code together, asking *why* it works, what the edge cases are, and what we would have done differently. Explaining code has become as valuable a skill as writing it.\n\n## What didn't work\n\nNot everything landed. A few honest lessons:\n\n- **Overconfidence is the main risk.** Plausible-looking code with subtle bugs is more dangerous than obviously broken code.\n- **Context matters.** The tools struggled with our older, less documented systems. They were far more useful in well-structured, well-tested areas.\n- **Consistency suffers without guidelines.** Different engineers prompted differently and got differently styled code until we agreed on shared conventions.\n\n## What we'd tell another team\n\nIf you're starting out, here is what we'd recommend:\n\n- **Set expectations early** about ownership and review standards.\n- **Invest in tests first.** Good test coverage is what makes AI-assisted speed safe.\n- **Share what works.** We keep a living document of effective prompts and known pitfalls.\n- **Measure outcomes, not output.** Lines of code and pull request counts mean little. Cycle time, defect rates, and developer satisfaction tell the real story.\n\n## Looking ahead\n\nAfter six months, we don't see AI assistants as replacing engineering judgment. They've raised the premium on it. The work has moved toward design, communication, and critical thinking, and away from keystrokes.\n\nOur next steps are to formalize our guidelines, explore the tools for debugging and incident response, and keep a close eye on how junior engineers are growing.\n\nWe're still learning, but the shift is real, and it has made us think harder about what it means to build software well.\n\n---\n\n*I wrote this without specifics about your team, so it stays general. If you share real details, such as the tools you use, metrics like cycle time or PR volume, a memorable anecdote, or team size, I can make it more concrete and give it your voice.*",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "post-longo",
+  "lang": "en",
+  "cond": "B-regra-comum",
+  "run": 1,
+  "prompt": "Write a blog post (about 600 words) about how our engineering team's work changed in the first six months of using AI coding assistants.\n\nAvoid negative parallelisms such as \"it's not X, it's Y\" or \"not only X, but also Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "# Six Months with AI Coding Assistants: What Changed for Our Engineering Team\n\nSix months ago, we rolled out AI coding assistants across our engineering team. We expected faster typing and fewer trips to documentation. What we got was a shift in how we plan, review, and think about our craft. Here is what we have learned so far.\n\n## The First Month: Novelty and Friction\n\nThe early weeks were uneven. Some engineers adopted the tools immediately and used them for everything. Others tried them once, got a mediocre suggestion, and went back to their old habits. Both reactions made sense. The tools reward people who learn how to give them good context, and that skill takes practice.\n\nBy week four, we noticed a pattern. Engineers who wrote clear, specific prompts got useful output. Engineers who typed vague requests got vague code. Prompting turned out to be a form of technical writing, and the people who were already good at writing design docs picked it up fastest.\n\n## Where the Time Went\n\nThe biggest change was in how we spend our hours. Boilerplate, test scaffolding, migration scripts, and repetitive refactors now take minutes. A task like adding a new endpoint with validation, tests, and documentation used to fill an afternoon. Now the first draft arrives in the time it takes to make coffee.\n\nThat time did not vanish. It moved. We spend more of it reading code than writing it, and more of it on design discussions before a line gets generated. Engineers describe their day as a loop of specifying, reviewing, and refining. The work feels closer to editing than to drafting.\n\n## Code Review Got Harder and More Important\n\nReview became the busiest part of our process. Generated code often looks polished, which makes subtle errors easy to miss. We saw a few cases where a plausible-looking function handled the happy path well and quietly mishandled an edge case.\n\nWe responded with a few changes:\n\n- Authors now take full responsibility for every line in a pull request, regardless of who or what drafted it.\n- Pull request descriptions explain the intent and the tradeoffs, so reviewers can check the reasoning along with the syntax.\n- We raised our expectations for tests. A change without meaningful tests does not get merged.\n\nOur reviewers now ask more questions. Why this approach? What happens when the input is empty? Where does this fail? Those questions have always been good practice, and the assistants gave us a reason to make them routine.\n\n## Junior Engineers Grew in Unexpected Ways\n\nWe worried that newer engineers would lean on the tools and skip the learning. Reality was more mixed. Juniors who used assistants as a tutor, asking for explanations and alternatives, progressed quickly. Those who pasted output without reading it stalled.\n\nMentorship shifted accordingly. Senior engineers now spend less time answering syntax questions and more time teaching judgment: how to evaluate a suggestion, when to reject it, and how to break a large problem into pieces an assistant can handle well.\n\n## Team Habits That Emerged\n\nWithout any top-down mandate, a few practices spread across the team:\n\n- A shared file of project conventions that we feed to the assistants, so output matches our style and architecture.\n- A habit of asking for two or three approaches before choosing one.\n- Short internal demos where engineers share prompts and workflows that worked.\n\nThe shared conventions file alone improved consistency noticeably. It also forced us to write down decisions that had lived only in people's heads.\n\n## What We Are Still Figuring Out\n\nSeveral questions remain open. How do we measure productivity honestly when output volume is easy to inflate? How do we keep deep system knowledge alive when a tool can produce working code without the author fully understanding it? How should onboarding change?\n\nWe do not have final answers. For now, we protect time for design thinking, keep review standards high, and encourage engineers to understand everything they ship.\n\n## Looking Ahead\n\nAfter six months, the assistants have become a normal part of our toolkit, like version control or a good debugger. The engineers who thrive are the ones who bring strong fundamentals, clear communication, and healthy skepticism. The tools amplify those qualities.\n\nOur next step is to look at the data more closely: cycle time, defect rates, and developer satisfaction. We will share what we find in a follow-up post.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "post-longo",
+  "lang": "en",
+  "cond": "B-regra-comum",
+  "run": 2,
+  "prompt": "Write a blog post (about 600 words) about how our engineering team's work changed in the first six months of using AI coding assistants.\n\nAvoid negative parallelisms such as \"it's not X, it's Y\" or \"not only X, but also Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "# Six Months with AI Coding Assistants: What Changed for Our Engineering Team\n\nSix months ago, we rolled out AI coding assistants across our engineering team. We expected faster typing and fewer trips to documentation. What we got was a shift in how we plan, review, and think about the work itself. Here is what we've learned.\n\n## The First Month: Novelty and Friction\n\nThe early weeks were uneven. Some engineers adopted the tools immediately and kept them open all day. Others tried them once, got a mediocre suggestion, and went back to their old habits. Prompts were vague, so results were vague. People accepted code they didn't fully read, and a few of those suggestions came back to bite us in review.\n\nBy the end of the first month, a pattern emerged. Engineers who treated the assistant like a capable junior colleague, giving it context, clear goals, and constraints, got far better output than those who treated it like a search box.\n\n## Where the Time Went\n\nThe most visible change was in routine work. Boilerplate, test scaffolding, data migrations, and API client code that once took an afternoon now takes an hour. Writing unit tests, which many of us postponed, became something we do alongside the feature instead of after it. Our test coverage rose steadily over the period, and nobody had to schedule a \"testing sprint\" to make it happen.\n\nDebugging also changed. Pasting a stack trace and a relevant module into an assistant often surfaces the cause within minutes. We still verify the diagnosis ourselves, but the starting point is much closer to the answer.\n\n## Code Review Became the Center of Gravity\n\nAs more code got written faster, review became the bottleneck. Pull requests grew larger, and reviewers had to evaluate code that the author may not have typed line by line. We responded with a few changes:\n\n- **Smaller pull requests.** We set a soft limit on diff size and ask authors to split work into reviewable pieces.\n- **Authors own every line.** If your name is on the PR, you can explain any part of it. \"The assistant wrote it\" is never an acceptable answer in review.\n- **Review checklists.** We added prompts for things assistants commonly get wrong: subtle edge cases, outdated library usage, and duplicated logic that already exists elsewhere in the codebase.\n\nReview time per PR went up slightly at first, then settled as the team got better at spotting the typical failure patterns.\n\n## Skills That Gained Value\n\nWriting clear specifications turned out to be a core engineering skill. Engineers who can describe a problem precisely, including inputs, outputs, and edge cases, get working code faster. Architecture knowledge also matters more, since the assistant can produce a function quickly but has little sense of how it fits into our system's long-term design.\n\nJunior engineers have been a particular focus. They ship faster, but we worry about them skipping the struggle that builds deep understanding. Our response was to pair them with senior engineers for design discussions and to encourage them to ask the assistant to explain code, not just generate it. Several juniors told us the explanations helped them learn unfamiliar parts of the codebase far more quickly than reading alone.\n\n## What We Still Watch Carefully\n\nSecurity and licensing remain on our radar. We established guidelines about what code and data can be shared with the tools, and we run the same static analysis and dependency checks on all code regardless of origin. We also noticed that assistants can nudge a codebase toward inconsistency, with each suggestion plausible on its own but stylistically different. Linters and shared conventions help here.\n\n## Looking Ahead\n\nAfter six months, the team spends less time on mechanical work and more on design, review, and conversations with product and customers. Productivity gains are real but modest compared to the hype, and they come with new responsibilities. The teams that benefit most are the ones that invest in good practices around the tools.\n\nOur next step is measuring outcomes more rigorously: cycle time, defect rates, and developer satisfaction. We'll share those numbers in a follow-up post. For now, the headline is simple: the tools changed what we spend our attention on, and that has made the work more interesting.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "post-longo",
+  "lang": "en",
+  "cond": "B-regra-comum",
+  "run": 3,
+  "prompt": "Write a blog post (about 600 words) about how our engineering team's work changed in the first six months of using AI coding assistants.\n\nAvoid negative parallelisms such as \"it's not X, it's Y\" or \"not only X, but also Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "# Six Months with AI Coding Assistants: What Changed for Our Engineering Team\n\nSix months ago, we rolled out AI coding assistants across our engineering team. We expected faster typing and fewer trips to documentation. What we got was a shift in how we plan, review, and think about the shape of our work. Here is what we have seen so far.\n\n## The first month: novelty and friction\n\nThe early weeks were uneven. Some engineers adopted the tools on day one and some waited to see what happened. Suggestions were often useful and occasionally wrong in ways that took time to spot. We spent more energy than expected on questions like \"Which tasks suit the assistant?\" and \"How do we phrase a request so the result is usable?\"\n\nBy the end of the first month, patterns emerged. The assistants did well with boilerplate, test scaffolding, small refactors, and translating between languages or frameworks. They did less well with ambiguous requirements and with code that depended on context spread across many services.\n\n## Where the time went\n\nThe clearest change was in how we spent our hours. Writing the first draft of code takes much less time now. Reading, evaluating, and steering that code takes more. Engineers describe their days as a mix of directing and reviewing, with fewer long stretches of typing.\n\nTasks that used to sit in the backlog because they were tedious, such as migrating old test suites, adding missing documentation, and cleaning up lint warnings, got done. Nobody scheduled a cleanup sprint. Engineers simply handed these chores to the assistant between other tasks.\n\n## Code review grew in importance\n\nPull requests got larger and more frequent in the early months, and our reviewers felt the strain. We responded with a few agreements:\n\n- Authors read and understand every line they submit, whoever or whatever wrote it.\n- Pull requests describe the intent and the testing done, so reviewers do not have to reverse-engineer either.\n- Smaller changes are preferred, even when the assistant makes a large change easy to produce.\n\nReview quality improved once these norms settled. Reviewers also began asking sharper questions about design, since the syntax was rarely the problem anymore.\n\n## Junior and senior engineers felt it differently\n\nJunior engineers gained speed and confidence. They could explore unfamiliar codebases, ask for explanations, and get unstuck without waiting for a colleague. We also had to be deliberate about learning. We encouraged them to explain generated code back to a mentor, which turned the assistant into a teaching aid rather than a shortcut around understanding.\n\nSenior engineers found their judgment in higher demand. Deciding what to build, spotting subtle bugs, and defining clear boundaries between components all became more valuable as raw code production got cheaper. Several told us they now spend more time on architecture and written specifications than before.\n\n## Writing became a core engineering skill\n\nThe quality of the output tracks the quality of the input. Engineers who write precise, well-scoped descriptions of a task get better results. This pushed us toward clearer tickets, better design docs, and more explicit acceptance criteria. Those habits help the humans on the team too, and onboarding has felt smoother as a result.\n\n## What we are still working out\n\nSeveral questions remain open. How do we measure productivity honestly when lines of code and commit counts no longer reflect effort? How do we keep security reviews rigorous when changes arrive faster? How do we make sure skills like debugging from first principles stay sharp across the team?\n\nWe are experimenting with pairing sessions that skip the assistant, regular retrospectives on where the tools helped or hurt, and a shared document of prompts and practices that worked.\n\n## Looking ahead\n\nAfter six months, our view is balanced and optimistic. The assistants have taken over a meaningful share of the mechanical work, and that has freed people to spend more time on design, quality, and collaboration. The team still owns the outcomes, and the tools extend what each person can reach.\n\nOver the next six months, we plan to refine our review practices, invest in internal tooling that gives the assistants better context about our systems, and keep sharing what we learn. If your team is on a similar path, we would love to compare notes.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "post-longo",
+  "lang": "en",
+  "cond": "C-regra-copydesk",
+  "run": 1,
+  "prompt": "Write a blog post (about 600 words) about how our engineering team's work changed in the first six months of using AI coding assistants.\n\nDo not use correctio, what lists of AI writing signs call negative parallelism: denying one thing in order to assert another, as in \"it's not X, it's Y\" or \"not only X, but Y\". The text creates an expectation the reader did not have just to knock it down. This also applies when the denial and the correction are in separate sentences, as in \"The curve didn't climb. It jumped, twice.\" Write what happened instead.",
+  "model": "claude-sonnet-5-5",
+  "response": "# Six Months with AI Coding Assistants: What Changed for Our Engineering Team\n\nSix months ago, we rolled out AI coding assistants to the whole engineering team. We had no grand plan, just a few questions: would people use them, would the code stay healthy, and would the work feel better or worse? Here is what we saw.\n\n## The first month: novelty and friction\n\nAdoption started unevenly. A few engineers had used these tools at home and took to them right away. Others tried them for a day, got a mediocre suggestion, and went back to their old habits. Early on, we spent a lot of time on prompts, trading tips in a shared channel about which phrasing produced useful results and which produced confident nonsense.\n\nProductivity did not jump in that first month. People were learning a new skill, and learning takes time. Some pull requests took longer because reviewers had to work out which parts the assistant had written and whether the author understood them.\n\n## Months two and three: finding the sweet spots\n\nBy the second month, patterns emerged. The assistants proved strongest on well-bounded tasks: writing unit tests, scaffolding endpoints, translating code between languages, drafting migration scripts, and explaining unfamiliar parts of the codebase. New hires found the explanation use case especially valuable. A question that once waited for a senior engineer's free hour now got an immediate first answer, and the senior engineer's time went to the harder follow-ups.\n\nTest coverage rose noticeably in this period. Writing a test used to feel like a tax at the end of a task. With an assistant drafting the first version, engineers started adding tests as a matter of course, and they spent their effort on edge cases the draft missed.\n\n## Months four and five: review becomes the main skill\n\nAs more code arrived faster, code review became the bottleneck. Reading code carefully turned out to matter more than writing it quickly. We saw a few bugs slip through that came from plausible-looking code nobody had examined closely enough: an off-by-one in a pagination helper, a retry loop with no upper bound, a dependency that did not exist.\n\nWe responded with some team agreements:\n\n- The author owns every line in a pull request, whoever or whatever drafted it.\n- Authors explain the intent of non-obvious changes in the description.\n- Generated tests get the same scrutiny as generated code, since a test that asserts the wrong behavior is worse than no test.\n- Security-sensitive areas such as authentication, payments, and data access get a second reviewer.\n\nThese rules cost little, and they restored our confidence in what we merged.\n\n## Month six: how the work feels\n\nThe biggest change shows up in how engineers describe their days. They spend less time on boilerplate and more time on design discussions, on reading code, and on talking to the people who use what we build. Several engineers told us they now take on tasks in unfamiliar languages or services that they would once have handed off. Our team's range has widened.\n\nThere are costs as well. Some engineers worry about their fundamentals getting rusty, and a few juniors have leaned on suggestions before building their own mental models. We now pair juniors with seniors on exercises where the assistant is switched off, and we hold regular sessions where someone walks through a piece of code line by line.\n\n## What we would tell another team\n\nStart with a small group and collect their habits before a broad rollout. Write down your review expectations early. Measure outcomes you care about, such as cycle time, defect rates, and onboarding speed, and skip the raw count of lines produced. Give people time to learn, because the benefits grew steadily as skills improved.\n\nWe are keeping the assistants. Next, we plan to try them on larger refactors and incident response, and we will report back on what we find.\n\n---\n\nI had no figures from your team, so I left out specific numbers and described the changes in general terms. If you can share real metrics, such as cycle time, test coverage, or survey results, or details like the tools you used, I can work them in to make the post more concrete.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "post-longo",
+  "lang": "en",
+  "cond": "C-regra-copydesk",
+  "run": 2,
+  "prompt": "Write a blog post (about 600 words) about how our engineering team's work changed in the first six months of using AI coding assistants.\n\nDo not use correctio, what lists of AI writing signs call negative parallelism: denying one thing in order to assert another, as in \"it's not X, it's Y\" or \"not only X, but Y\". The text creates an expectation the reader did not have just to knock it down. This also applies when the denial and the correction are in separate sentences, as in \"The curve didn't climb. It jumped, twice.\" Write what happened instead.",
+  "model": "claude-sonnet-5-5",
+  "response": "# Six Months with AI Coding Assistants: What Changed on Our Team\n\nSix months ago we rolled out AI coding assistants to the whole engineering team. Here is what the work looks like now.\n\n## The first month was noisy\n\nEveryone used the tools differently. Some engineers accepted every suggestion and shipped fast, then spent the following week untangling subtle bugs. Others turned the assistant off after one bad autocomplete. By week four we had a shared Slack channel full of examples, good and bad, and that channel became our informal training program.\n\n## Boilerplate disappeared from our days\n\nThe clearest early gain came from repetitive work: API client wrappers, migration scripts, config files, test scaffolding, data mappers. Tasks that used to eat an afternoon now take twenty minutes of prompting and review. Engineers reclaimed hours each week for design discussions, profiling, and the refactors that had sat in the backlog for a year.\n\n## Code review moved to the center\n\nWriting code got cheaper, so reading code became the bottleneck. Pull requests grew larger and arrived more often. Our reviewers adapted in three ways:\n\n- We set a soft limit on PR size and ask authors to split anything bigger.\n- Authors now annotate their own PRs, flagging which parts were generated and which they wrote by hand.\n- Reviewers spend more time on intent. They ask whether the change solves the right problem and whether the approach fits our architecture, since syntax errors rarely survive to review anymore.\n\nReview quality became the best predictor of whether AI assistance helped or hurt a given project.\n\n## Juniors and seniors gained different things\n\nOur junior engineers ramped up faster. They could ask the assistant to explain an unfamiliar module, then verify the explanation by reading the code. Questions that once waited for a senior's free hour got answered in minutes.\n\nSenior engineers used the tools to explore. They would prototype three approaches to a problem in one afternoon, compare them, and pick one with evidence. Several of them told us the biggest change was in how much they were willing to try.\n\nWe also had to watch for skill atrophy. One junior engineer realized she could no longer write a SQL join from memory. We now run a monthly \"no assistant\" exercise, and people enjoy it more than we expected.\n\n## Tests and documentation improved\n\nGenerated tests gave us broader coverage quickly. They needed careful editing, because the assistant tends to write tests that confirm what the code already does, including its bugs. Engineers learned to write the test cases first and let the assistant fill in the setup code. Documentation followed a similar path. Draft READMEs and docstrings now appear with almost every change, and a human edits them for accuracy.\n\n## What went wrong\n\nWe had two incidents traced to unreviewed generated code. One introduced an off-by-one error in a billing calculation, and the other pulled in a dependency nobody had vetted. Both were caught within a day, and both led to policy changes: dependency additions now require explicit approval, and anything touching money needs a second reviewer regardless of who or what wrote it.\n\nSecurity reviews also got more attention. Assistants reproduce patterns from their training data, and some of those patterns are outdated. We added static analysis checks to CI that run on every PR.\n\n## What we do now\n\nOur working rules after six months are short:\n\n1. The author owns every line, whoever or whatever typed it.\n2. Small PRs, always.\n3. Write the tests' intent yourself.\n4. Share prompts that worked in the team channel.\n5. Practice without the assistant regularly.\n\n## Looking ahead\n\nOur cycle time dropped, and the team's attention moved toward design, review, and product questions. The next six months will focus on measuring quality alongside speed: defect rates, review turnaround, and how long engineers take to feel productive in a new codebase. We will report back with numbers.\n\n---\n\n*Note: I had no data from your team, so the anecdotes, incidents, and practices above are illustrative. Replace them with your real examples and metrics before publishing.*",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "post-longo",
+  "lang": "en",
+  "cond": "C-regra-copydesk",
+  "run": 3,
+  "prompt": "Write a blog post (about 600 words) about how our engineering team's work changed in the first six months of using AI coding assistants.\n\nDo not use correctio, what lists of AI writing signs call negative parallelism: denying one thing in order to assert another, as in \"it's not X, it's Y\" or \"not only X, but Y\". The text creates an expectation the reader did not have just to knock it down. This also applies when the denial and the correction are in separate sentences, as in \"The curve didn't climb. It jumped, twice.\" Write what happened instead.",
+  "model": "claude-sonnet-5-5",
+  "response": "# Six Months with AI Coding Assistants: What Changed on Our Team\n\nSix months ago we gave every engineer on the team access to an AI coding assistant. We set a loose goal: use it on real work, keep notes, and compare experiences at a monthly retro. Here is what we saw.\n\n## Boilerplate went first\n\nIn the first weeks, the biggest gains came from scaffolding, config files, database migrations, test fixtures, and API clients. Tasks that used to fill an afternoon took twenty minutes. With that time freed, engineers started pulling tickets that had sat in the backlog for a year: small refactors, dependency upgrades, lint cleanups, and flaky test fixes. Our backlog of \"someday\" items shrank by [X%] by month four.\n\n## Review became the busiest part of the job\n\nPull request volume rose by [X%], and diffs grew larger. Reviewers were reading code that the author had not typed line by line, and review queues slowed down in months two and three.\n\nWe responded with a few team rules:\n\n- Authors read their own diff in full before requesting review.\n- PR descriptions say which parts the assistant generated and what the author verified by hand.\n- Diffs over roughly 400 lines get split.\n\nAfter these changes, median review time returned to its earlier level, and reviewers reported that the descriptions helped them focus their attention.\n\n## Tests and documentation got cheaper\n\nAssistants write tests quickly, so coverage climbed. We also found that some generated tests mirrored the implementation and would have passed even with a bug in place. We added a review checklist item: every new test must fail when the behavior it describes breaks. Engineers now sometimes break the code on purpose to confirm this.\n\nDocumentation improved as well. READMEs, runbooks, and onboarding guides got updated because drafting them cost minutes. People still edit the drafts, since the assistant fills gaps with plausible guesses about how our systems work.\n\n## Junior engineers asked different questions\n\nNewer team members shipped faster, and their questions moved from syntax toward design: where a responsibility belongs, how a failure should propagate, what a good boundary looks like. Senior engineers spent more time in pairing sessions on those topics. We also started asking authors to explain any generated code in their own words during review. That practice surfaced gaps in understanding early and made the review conversation richer.\n\n## Habits that worked\n\n- **Write the spec first.** A clear ticket with acceptance criteria produced better output than a vague prompt.\n- **Keep a conventions file.** A shared document describing our architecture, naming, and testing style gave the assistant context and gave new hires the same.\n- **Commit small and often.** Frequent commits made it easy to revert when a suggestion went sideways.\n- **Run the tests before trusting anything.** This habit caught more problems than any other.\n\n## Habits that failed\n\nLong sessions with loose prompts drifted away from the original goal, and we learned to restart with a fresh, focused request. Accepting suggestions in parts of the codebase nobody on the team understood well produced our most expensive bugs. When the author cannot judge the output, the reviewer ends up doing all the verification.\n\n## What we are watching next\n\nSpeed is easy to see. Quality takes longer to measure, so for the next six months we are tracking defect rates, incident counts, on-call load, and how long it takes new engineers to become productive. We also want to learn how the assistant changes planning, since estimates based on old assumptions now run high for some tasks and low for others.\n\nAfter six months, the assistant has become a regular teammate in our workflow, and our habits around specs, review, and testing have adjusted to match. The next retro will tell us whether the quality numbers agree with how good the speed feels.\n\n---\n\nI don't have your team's actual figures, so I left the bracketed placeholders for you to fill in. The anecdotes (review rules, test checklist, junior engineer shift) are plausible examples. Swap in your real ones so the post reflects what happened on your team.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "post-longo",
+  "lang": "pt",
+  "cond": "A-sem-regra",
+  "run": 1,
+  "prompt": "Escreva um texto de blog (cerca de 600 palavras) sobre como o trabalho do nosso time de engenharia mudou nos primeiros seis meses usando assistentes de IA para programar.",
+  "model": "claude-sonnet-5-5",
+  "response": "# Seis meses com assistentes de IA: o que mudou no nosso time de engenharia\n\nQuando começamos a usar assistentes de IA para programar, a expectativa era simples: escrever código mais rápido. Seis meses depois, a velocidade mudou, mas o que mais mudou foi a forma como pensamos, revisamos e colaboramos.\n\n## O começo: entusiasmo e desconfiança\n\nNas primeiras semanas, a adoção foi irregular. Parte do time abraçou a ferramenta de imediato, e outra parte ficou cética, com razão. Havia receio de código plausível, mas errado, e de perder o domínio sobre o próprio sistema.\n\nCombinamos uma regra desde o início: **quem submete o código responde por ele**, independentemente de quem o escreveu. Isso tirou a discussão do campo ideológico e a levou para o prático. A IA é uma ferramenta, e a responsabilidade continua sendo nossa.\n\n## O que ficou mais rápido\n\nAs tarefas repetitivas foram as que mais mudaram. Testes unitários, código de configuração, migrações simples, documentação de funções e scripts internos, que antes consumiam horas, passaram a levar minutos.\n\nTambém ficou mais fácil explorar código desconhecido. Quem entra num módulo legado pode pedir um resumo do fluxo, perguntar por que algo foi feito de certo jeito e testar hipóteses antes de mexer. O tempo de onboarding de novas pessoas caiu de forma perceptível.\n\n## O que ficou mais difícil\n\nNem tudo melhorou. Três problemas apareceram com frequência:\n\n- **Revisões de código mais pesadas.** Quando gerar código é barato, o volume de pull requests cresce, e o gargalo passa a ser a revisão. Tivemos de aprender a revisar com mais atenção, não com menos.\n- **Excesso de confiança.** Código que \"parece certo\" passa mais fácil do que deveria. Alguns bugs sutis chegaram perto da produção justamente por isso.\n- **Diffs grandes demais.** A IA tende a mudar mais do que o necessário. Passamos a pedir alterações pequenas e focadas, e a recusar PRs que misturavam assuntos.\n\n## Como o papel de cada pessoa mudou\n\nO tempo do time migrou da digitação para o julgamento. Gastamos menos energia escrevendo a primeira versão e mais definindo o problema, desenhando a solução e validando o resultado.\n\nIsso valorizou habilidades que já eram importantes: descrever bem o que se quer, conhecer a arquitetura, escrever bons testes e saber dizer \"isso não está certo\". Pessoas mais experientes se beneficiaram bastante, porque identificam rápido quando a sugestão foge do caminho. Para quem está começando, o desafio é maior, e por isso reforçamos o pareamento e as conversas sobre o porquê das decisões, não só sobre o resultado.\n\n## Práticas que adotamos\n\nAlgumas regras simples fizeram diferença:\n\n1. **Testes primeiro, sempre que possível.** Eles funcionam como contrato para validar o que a IA produz.\n2. **PRs pequenos.** Facilitam a revisão e reduzem o risco.\n3. **Contexto documentado.** Manter convenções e decisões de arquitetura por escrito melhora as sugestões e ajuda as pessoas também.\n4. **Nada de dados sensíveis nos prompts.** Definimos com clareza o que pode e o que não pode ser compartilhado com as ferramentas.\n5. **Compartilhar aprendizados.** Reservamos um espaço recorrente para trocar prompts, truques e erros.\n\n## Os números (e os limites deles)\n\nObservamos ganhos em tempo de entrega de tarefas rotineiras [inserir métrica], cobertura de testes [inserir métrica] e tempo de onboarding [inserir métrica]. Ainda assim, desconfiamos de métricas isoladas. Entregar mais código não significa entregar mais valor, e continuamos acompanhando qualidade, incidentes e satisfação do time.\n\n## O que aprendemos\n\nA principal lição é que assistentes de IA amplificam a cultura de engenharia que já existe. Times com boas práticas de teste, revisão e documentação colhem mais benefícios. Times sem elas tendem a acumular problemas mais rápido.\n\nPara os próximos seis meses, queremos aprofundar o uso em tarefas mais complexas, melhorar nossos processos de revisão e medir o impacto com mais rigor.\n\nSeguimos curiosos, e atentos. A IA acelera o trabalho, mas decidir o que construir, e se está bem construído, continua sendo coisa de gente.\n\n---\n\n*Nota: deixei marcadores `[inserir métrica]` onde entram números reais do time. Se quiser, me passe os dados, o tom (mais técnico, mais pessoal) e o público-alvo, e eu ajusto o texto.*",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "post-longo",
+  "lang": "pt",
+  "cond": "A-sem-regra",
+  "run": 2,
+  "prompt": "Escreva um texto de blog (cerca de 600 palavras) sobre como o trabalho do nosso time de engenharia mudou nos primeiros seis meses usando assistentes de IA para programar.",
+  "model": "claude-sonnet-5-5",
+  "response": "# Como o trabalho do nosso time de engenharia mudou em seis meses com assistentes de IA\n\nHá seis meses, incorporamos assistentes de IA ao nosso fluxo diário de programação. Na época, a expectativa era simples: escrever código mais rápido. O que aconteceu foi mais interessante. A velocidade aumentou, sim, mas o que realmente mudou foi a natureza do nosso trabalho.\n\n## O começo: entusiasmo e desconfiança\n\nNas primeiras semanas, o time se dividiu. Parte das pessoas adotou a ferramenta com entusiasmo; outra parte a tratou com ceticismo, e com razão. Víamos sugestões brilhantes ao lado de erros sutis, e ficou claro que aceitar código sem revisar era a receita para problemas.\n\nEstabelecemos uma regra logo cedo: **quem pede o código é responsável por ele**. Não importa se foi escrito por uma pessoa ou por um modelo; o *pull request* leva o nome de quem o abriu. Essa regra simples reduziu bastante a ansiedade e evitou o clássico \"foi a IA que fez\".\n\n## O que ficou mais rápido\n\nAs tarefas repetitivas foram as primeiras a mudar. Testes unitários, *boilerplate*, migrações, documentação de funções e scripts de automação passaram de horas para minutos. Tarefas que antes ficavam eternamente no fim do backlog, como atualizar dependências ou padronizar o tratamento de erros em dezenas de arquivos, finalmente saíram do papel.\n\nOutro ganho foi a exploração de código desconhecido. Quem entra em um módulo legado agora consegue pedir um resumo, rastrear fluxos e levantar hipóteses em poucos minutos. O tempo de integração de pessoas novas caiu de forma perceptível.\n\n## O que ficou mais difícil\n\nNem tudo foi ganho. Com a geração de código mais barata, o gargalo migrou para a **revisão**. Os pull requests ficaram maiores e mais frequentes, e revisar código que você não viu nascer exige outro tipo de atenção. Tivemos que ajustar processos: PRs menores, descrições mais claras e checklists de revisão focados em lógica de negócio, segurança e casos de borda.\n\nTambém percebemos o risco da complacência. Quando o código parece correto e bem formatado, é tentador confiar nele. Tivemos alguns bugs que passaram justamente por isso, e cada um virou aprendizado para o time.\n\n## Mudanças nos papéis\n\nA mudança mais profunda foi no que valorizamos. Escrever código sintaticamente correto deixou de ser o diferencial. Ganharam peso:\n\n- **Clareza ao especificar o problema.** Um bom prompt é, no fundo, uma boa especificação.\n- **Julgamento de design.** Saber o que construir e o que *não* construir importa mais do que nunca.\n- **Capacidade de revisão e depuração.** Ler código criticamente tornou-se uma habilidade central.\n- **Conhecimento de domínio.** A IA conhece padrões gerais, mas não conhece o nosso negócio.\n\nEngenheiros mais juniores aprenderam mais rápido com explicações sob demanda, mas também precisamos ser intencionais: pedir que expliquem o que o código faz, e não apenas que o façam funcionar, para que o aprendizado não fosse superficial.\n\n## O que aprendemos\n\nDepois de seis meses, nossas principais lições são estas:\n\n1. **A IA amplifica o processo que você já tem.** Times com boas práticas de teste e revisão se beneficiaram mais.\n2. **Testes automatizados são a rede de segurança.** Sem eles, a velocidade vira risco.\n3. **Contexto é tudo.** Quanto melhor documentamos convenções e arquitetura, melhores foram os resultados.\n4. **Medir importa.** Não olhamos só para volume de código, mas para qualidade, tempo de entrega e incidentes.\n\n## E agora?\n\nNão vemos a IA como substituta do time, e sim como uma colega rápida, incansável e às vezes teimosa, que precisa de direção clara e supervisão. Nosso trabalho se deslocou da digitação para o raciocínio: menos tempo escrevendo linhas, mais tempo decidindo o que vale a pena construir e garantindo que funcione bem.\n\nOs próximos seis meses devem trazer novos desafios, como agentes mais autônomos e políticas mais refinadas de segurança e privacidade. Mas, se a primeira metade do ano nos ensinou algo, é que a tecnologia muda rápido; o que nos mantém no controle é a disciplina de engenharia.\n\n*E você, como o seu time tem lidado com essa transição? Compartilhe sua experiência nos comentários.*",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "post-longo",
+  "lang": "pt",
+  "cond": "A-sem-regra",
+  "run": 3,
+  "prompt": "Escreva um texto de blog (cerca de 600 palavras) sobre como o trabalho do nosso time de engenharia mudou nos primeiros seis meses usando assistentes de IA para programar.",
+  "model": "claude-sonnet-5-5",
+  "response": "# Como o trabalho do nosso time de engenharia mudou em seis meses com assistentes de IA\n\nHá seis meses, adotamos assistentes de IA para programar no dia a dia do time. Não foi uma decisão dramática, nem uma revolução de um dia para o outro. Foi uma mudança gradual, cheia de ajustes, e hoje o nosso jeito de trabalhar é bem diferente. Aqui vai o que aprendemos.\n\n## O começo: curiosidade e ceticismo\n\nNo início, a equipe estava dividida. Parte do time via os assistentes como um autocomplete mais esperto; outra parte temia que o código gerado fosse superficial e difícil de manter. Ambos os lados tinham um pouco de razão.\n\nAs primeiras semanas foram de experimentação. Testamos o assistente em tarefas pequenas: escrever testes unitários, gerar boilerplate, explicar trechos de código legado. Os ganhos de velocidade apareceram rápido, mas também os primeiros tropeços: sugestões que pareciam corretas e escondiam bugs sutis, ou soluções que ignoravam convenções do nosso projeto.\n\n## O que realmente mudou\n\n**1. Menos tempo em tarefas repetitivas.** Migrações simples, configuração de ferramentas, documentação de funções e testes de rotina passaram a consumir uma fração do tempo. Isso liberou energia para o que exige julgamento: arquitetura, modelagem de dados e decisões de produto.\n\n**2. Revisão de código ganhou importância.** Quando escrever código fica mais barato, revisar passa a ser o gargalo. Percebemos que ler código com atenção é uma habilidade central, ainda mais do que antes. Passamos a revisar o código gerado por IA com o mesmo rigor (ou mais) que o escrito por humanos.\n\n**3. Onboarding mais rápido.** Quem entrou no time nos últimos meses conseguiu entender a base de código muito mais depressa, perguntando ao assistente sobre módulos, dependências e decisões passadas. Isso reduziu a carga sobre os engenheiros mais experientes.\n\n**4. Mudança na forma de descrever problemas.** Aprendemos que a qualidade do resultado depende da qualidade do contexto. Escrever bem o que queremos, com restrições, exemplos e critérios de aceite, virou uma competência valorizada. Curiosamente, isso também melhorou nossos tickets e nossa comunicação interna.\n\n## O que não funcionou tão bem\n\nNem tudo foi positivo. Alguns pontos exigiram atenção:\n\n- **Excesso de confiança.** Houve momentos em que aceitamos sugestões sem entender completamente. Isso gerou retrabalho. Hoje temos uma regra simples: ninguém envia código que não consiga explicar.\n- **Inconsistência de estilo.** Sem diretrizes claras, o código gerado variava bastante. Documentar convenções e padrões do projeto ajudou muito.\n- **Habilidades que podem enferrujar.** Alguns engenheiros mais novos relataram receio de depender demais da ferramenta. Incentivamos momentos de resolução de problemas sem assistência e sessões de estudo em grupo.\n\n## Novas práticas que adotamos\n\nAo longo do tempo, algumas práticas se consolidaram:\n\n- Definimos um guia interno com boas práticas para usar assistentes, incluindo o que nunca compartilhar com eles (credenciais, dados sensíveis de clientes).\n- Mantemos arquivos de contexto nos repositórios, com convenções, arquitetura e comandos úteis.\n- Incluímos testes automatizados como requisito para qualquer mudança significativa, o que serve como rede de segurança.\n- Fazemos retrospectivas periódicas para compartilhar prompts e fluxos que funcionaram.\n\n## E agora?\n\nDepois de seis meses, nossa conclusão é que os assistentes de IA não substituem o engenheiro: mudam o foco do trabalho. Gastamos menos tempo digitando e mais tempo pensando, revisando e decidindo. O papel do profissional se aproxima do de um editor e arquiteto, alguém que dirige o trabalho e responde pelo resultado.\n\nOs próximos passos incluem medir melhor o impacto, com métricas de tempo de entrega e qualidade, e explorar fluxos mais autônomos, mantendo sempre uma supervisão humana consciente.\n\nSe há uma lição que levamos, é esta: a tecnologia acelera, mas o critério continua sendo nosso.\n\n---\n\n*Se quiser, posso ajustar o tom (mais técnico, mais pessoal ou mais institucional), incluir números e exemplos reais do time ou adaptar o texto para um formato como LinkedIn ou newsletter.*",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "post-longo",
+  "lang": "pt",
+  "cond": "B-regra-comum",
+  "run": 1,
+  "prompt": "Escreva um texto de blog (cerca de 600 palavras) sobre como o trabalho do nosso time de engenharia mudou nos primeiros seis meses usando assistentes de IA para programar.\n\nEvite paralelismos negativos, como \"não é X, é Y\" ou \"não só X, mas também Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "# Seis meses com assistentes de IA: o que mudou no nosso dia a dia de engenharia\n\nHá seis meses, adotamos assistentes de IA para programar no nosso time. Começamos com ceticismo moderado e uma lista de dúvidas: a qualidade do código se sustentaria? Os revisores ficariam sobrecarregados? Os desenvolvedores mais novos aprenderiam menos? Meio ano depois, temos respostas parciais e algumas surpresas que vale compartilhar.\n\n## O ritmo das primeiras semanas\n\nNas primeiras semanas, a produtividade aparente subiu rápido. Tarefas pequenas, como escrever testes, criar migrações, ajustar tipos e documentar funções, passaram a levar minutos. Pull requests começaram a chegar mais cedo e em maior volume.\n\nEsse volume trouxe um efeito colateral previsível: a fila de revisão cresceu. O gargalo saiu da escrita e foi parar na leitura. Precisamos reaprender a revisar código, dando mais atenção à intenção da mudança e menos à sintaxe, que as ferramentas já acertam com frequência.\n\n## Onde o tempo passou a ser gasto\n\nHoje, o tempo de cada pessoa se distribui de outra maneira. Sobra menos para digitação e mais para três atividades:\n\n- **Especificar bem o problema.** Um pedido vago gera código plausível e errado. Quem escreve bons contextos, com restrições claras e exemplos de entrada e saída, obtém resultados muito melhores.\n- **Revisar com critério.** Ler código gerado exige o mesmo rigor de ler código de um colega novo. Passamos a perguntar com mais frequência \"por que isso foi feito assim?\".\n- **Desenhar a solução antes de implementar.** Conversas de arquitetura ganharam espaço, porque implementar ficou barato e escolher o caminho errado ficou, proporcionalmente, mais caro.\n\n## Mudanças nos processos\n\nAjustamos algumas práticas ao longo do caminho.\n\n**Pull requests menores.** Combinamos que mudanças geradas com apoio de IA devem ser divididas em partes revisáveis. Um diff de 1.500 linhas não recebe atenção de verdade, venha de onde vier.\n\n**Testes como contrato.** Passamos a escrever ou revisar os testes antes de aceitar a implementação. Isso dá ao time uma referência objetiva para julgar se o código faz o que deveria.\n\n**Registro de decisões.** Começamos a anotar nos PRs quando uma parte relevante foi gerada por IA e quais alternativas foram avaliadas. Isso ajuda quem revisa e quem vai manter o código depois.\n\n## Impacto nas pessoas\n\nA experiência variou bastante entre os perfis. Engenheiros seniores relataram ganho claro em tarefas repetitivas e em exploração de bibliotecas desconhecidas. Também notaram que passaram a gastar mais energia orientando e revisando.\n\nPara quem está começando, o quadro pede cuidado. A ferramenta acelera entregas, mas pode esconder lacunas de entendimento. Respondemos com sessões de pair programming em que a pessoa explica em voz alta o código aceito, e com a prática de pedir ao assistente explicações em vez de apenas soluções. O aprendizado continua acontecendo quando há curiosidade e acompanhamento.\n\n## O que ainda não resolvemos\n\nRestam questões abertas. Medir produtividade de forma honesta continua difícil: linhas e PRs por semana dizem pouco sobre valor entregue. Também estamos avaliando o impacto na dívida técnica, porque código fácil de gerar tende a se acumular. E seguimos discutindo políticas de segurança e privacidade sobre o que pode ser enviado às ferramentas.\n\n## Lições até agora\n\n1. Quem define bem o problema colhe mais resultado.\n2. A revisão de código ganhou importância e merece investimento.\n3. Testes sólidos sustentam a confiança no código gerado.\n4. Treinamento e acompanhamento protegem o aprendizado de quem está começando.\n5. Métricas simples enganam; conversas frequentes com o time informam melhor.\n\n## Próximos passos\n\nNos próximos meses, queremos testar fluxos em que o assistente executa tarefas mais longas, com checkpoints de revisão humana. Também pretendemos documentar um guia interno com exemplos de bons pedidos e de armadilhas comuns.\n\nSeis meses não bastam para conclusões definitivas, mas já mostram uma direção: o trabalho de engenharia ficou mais centrado em julgamento, comunicação e design. Se a tendência continuar, as habilidades que mais vão importar são as de pensar com clareza sobre o problema e verificar com cuidado a solução.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "post-longo",
+  "lang": "pt",
+  "cond": "B-regra-comum",
+  "run": 2,
+  "prompt": "Escreva um texto de blog (cerca de 600 palavras) sobre como o trabalho do nosso time de engenharia mudou nos primeiros seis meses usando assistentes de IA para programar.\n\nEvite paralelismos negativos, como \"não é X, é Y\" ou \"não só X, mas também Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "# Seis meses com assistentes de IA: o que mudou no nosso time de engenharia\n\nHá seis meses, adotamos assistentes de IA no fluxo diário de desenvolvimento. Começamos com desconfiança moderada e algumas apostas pequenas. Hoje, o balanço é suficientemente claro para ser compartilhado, com acertos, tropeços e hábitos novos.\n\n## O primeiro mês: curiosidade e atrito\n\nAs primeiras semanas foram de experimentação desordenada. Cada pessoa testava uma ferramenta diferente, escrevia prompts à sua maneira e tirava conclusões próprias. Alguns colegas ficaram impressionados logo de cara; outros abandonaram o assistente depois de duas sugestões ruins.\n\nO atrito maior apareceu na revisão de código. Pull requests chegavam maiores, com trechos que o próprio autor mal conseguia explicar. Percebemos rapidamente que gerar código ficou barato, e que o gargalo migrou para entender, revisar e validar.\n\n## Onde o tempo passou a ser gasto\n\nAntes, uma tarefa típica se dividia entre pesquisar, escrever e depurar. Agora, a escrita ocupa uma fatia bem menor. Em compensação, sobra mais tempo para o que antes ficava espremido: desenhar a solução, pensar em casos de borda, escrever testes e conversar com quem vai usar o que construímos.\n\nTarefas que pareciam chatas e eram adiadas, como migrar bibliotecas, atualizar dependências, cobrir módulos antigos com testes e documentar endpoints, viraram rotina. O assistente faz o primeiro rascunho e a pessoa revisa. Nosso backlog de dívida técnica encolheu mais em seis meses do que nos dois anos anteriores.\n\n## Novas habilidades em evidência\n\nDescrever bem um problema virou competência central. Quem escreve especificações claras, com contexto, restrições e exemplos, obtém resultados muito melhores. Isso favoreceu pessoas que já tinham o hábito de pensar antes de codar, e incentivou o restante do time a desenvolver esse hábito.\n\nA leitura crítica de código também ganhou peso. Revisar bem passou a ser uma habilidade de primeira linha, e dedicamos sessões semanais para analisar juntos sugestões do assistente, tanto as boas quanto as erradas. Esses encontros se tornaram um dos momentos mais úteis da semana.\n\n## Impacto nas pessoas mais novas e nas mais experientes\n\nPara quem está começando, o assistente funciona como um mentor sempre disponível. Dúvidas que antes ficavam travadas por vergonha de perguntar agora são resolvidas em minutos. Em contrapartida, precisamos cuidar para que ninguém pule o aprendizado dos fundamentos. Combinamos que, em tarefas de aprendizado, a pessoa explica a solução em voz alta antes de abrir o PR.\n\nPara as pessoas seniores, a mudança foi de ênfase. Sobrou mais tempo para arquitetura, mentoria e decisões de produto. Ao mesmo tempo, o papel de guardiã da qualidade ficou mais exigente, já que o volume de código a revisar cresceu.\n\n## Regras que adotamos\n\nDepois de alguns incidentes, estabelecemos acordos simples:\n\n- Quem abre o PR responde por cada linha, independentemente de quem a escreveu.\n- Código gerado passa pelos mesmos testes e pela mesma revisão que qualquer outro.\n- Dados sensíveis, chaves e informações de clientes nunca entram em prompts.\n- Mudanças grandes são quebradas em PRs pequenos, mais fáceis de revisar.\n\n## O que ainda nos preocupa\n\nNosso maior receio é a confiança excessiva. Sugestões bem formatadas e plausíveis passam com facilidade por erros sutis, e já tivemos bugs que só apareceram em produção por esse motivo. Também acompanhamos de perto a consistência da base de código, porque estilos divergentes se acumulam rápido quando cada pessoa gera código de um jeito.\n\n## O que vem a seguir\n\nNos próximos meses, queremos medir melhor o impacto, com indicadores como tempo de ciclo, taxa de defeitos e satisfação do time. Também pretendemos padronizar prompts e configurações compartilhadas para que o conhecimento acumulado circule entre todos.\n\nSeis meses depois, o saldo é positivo. Entregamos mais, aprendemos mais rápido e dedicamos mais tempo às decisões que exigem julgamento humano. O trabalho continua sendo de engenharia, com ferramentas novas na bancada e uma disciplina renovada sobre o que significa entregar software de qualidade.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "post-longo",
+  "lang": "pt",
+  "cond": "B-regra-comum",
+  "run": 3,
+  "prompt": "Escreva um texto de blog (cerca de 600 palavras) sobre como o trabalho do nosso time de engenharia mudou nos primeiros seis meses usando assistentes de IA para programar.\n\nEvite paralelismos negativos, como \"não é X, é Y\" ou \"não só X, mas também Y\".",
+  "model": "claude-sonnet-5-5",
+  "response": "# Seis meses com assistentes de IA: o que mudou no nosso dia a dia de engenharia\n\nHá seis meses, nosso time de engenharia começou a usar assistentes de IA para programar. Na época, havia entusiasmo, ceticismo e uma boa dose de curiosidade. Hoje, com meio ano de uso real em produção, temos dados, hábitos novos e algumas lições que vale a pena registrar.\n\n## O começo: testando com cautela\n\nComeçamos com um grupo pequeno, que usava o assistente para tarefas de baixo risco: escrever testes, gerar boilerplate, explicar trechos de código legado. Nas primeiras semanas, a produtividade oscilou. Parte do time gastava tempo demais revisando sugestões; outra parte aceitava tudo sem ler. Só depois de algumas semanas encontramos um ritmo saudável.\n\n## Onde o tempo passou a ser gasto\n\nA mudança mais visível foi a distribuição do nosso tempo. Escrever código linha a linha ocupa hoje bem menos espaço na rotina. Em compensação, crescem as atividades de especificar o que queremos, revisar o que foi produzido e decidir entre alternativas.\n\nUma tarefa que antes levava um dia, como migrar um módulo para uma nova versão de uma biblioteca, agora costuma caber em algumas horas. O ganho aparece principalmente em trabalhos repetitivos e bem delimitados. Em problemas de arquitetura ou em bugs sutis de concorrência, o assistente ajuda a levantar hipóteses, mas a decisão continua exigindo experiência humana.\n\n## A revisão de código ganhou importância\n\nCom mais código sendo produzido em menos tempo, o gargalo mudou de lugar. Os pull requests ficaram maiores e mais frequentes, e a revisão passou a ser a etapa que mais pesa. Ajustamos algumas práticas:\n\n- PRs menores, com um objetivo claro por mudança.\n- Descrições que explicam a intenção, e não apenas o que foi alterado.\n- Quem abre o PR assume a responsabilidade pelo código, independentemente de quem o escreveu.\n- Testes automatizados obrigatórios para qualquer trecho gerado com ajuda de IA.\n\nEssa última regra evitou vários problemas. Um código que parece correto e passa numa leitura rápida pode esconder suposições erradas, e os testes expõem isso cedo.\n\n## Aprendizado e onboarding\n\nUm efeito que não esperávamos foi a aceleração do onboarding. Pessoas recém-chegadas passaram a explorar o código com perguntas diretas ao assistente: como funciona este serviço, por que esta função existe, onde fica a lógica de autenticação. O tempo até a primeira contribuição relevante caiu de cerca de três semanas para pouco mais de uma.\n\nAo mesmo tempo, ficamos atentos ao risco de dependência. Desenvolvedores juniores precisam construir repertório, e isso pede prática deliberada. Criamos sessões semanais de programação em dupla sem assistente, para manter vivas as habilidades fundamentais e discutir o raciocínio por trás das soluções.\n\n## Escrever bem virou competência central\n\nDescobrimos que a qualidade do resultado depende muito da qualidade do pedido. Quem descreve o contexto, os limites e os critérios de aceitação recebe respostas muito melhores. Isso empurrou o time a escrever com mais clareza em tudo: tickets, documentação, mensagens de commit. Um efeito colateral positivo é que a comunicação entre as pessoas também melhorou.\n\n## Erros que cometemos\n\nNem tudo funcionou de primeira. Confiamos demais em sugestões para código sensível de segurança, e uma revisão posterior encontrou validações incompletas. Também deixamos a documentação interna desatualizada por um tempo, já que o assistente respondia com base no que estava no repositório, inclusive informações antigas. Hoje tratamos a documentação como parte do produto e a revisamos com frequência.\n\n## O que vem a seguir\n\nPara os próximos seis meses, queremos medir melhor o impacto. Além de velocidade de entrega, vamos acompanhar a taxa de defeitos, o tempo de revisão e a satisfação do time. Também pretendemos experimentar fluxos em que o assistente executa tarefas mais longas, com checkpoints de revisão humana.\n\nA conclusão provisória é que o trabalho de engenharia continua sendo sobre resolver problemas com qualidade. O que mudou foi o ponto onde investimos nossa atenção: menos digitação, mais julgamento, mais clareza e mais cuidado com o que vai para produção.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "post-longo",
+  "lang": "pt",
+  "cond": "C-regra-copydesk",
+  "run": 1,
+  "prompt": "Escreva um texto de blog (cerca de 600 palavras) sobre como o trabalho do nosso time de engenharia mudou nos primeiros seis meses usando assistentes de IA para programar.\n\nNão use correctio, o que as listas de sinais de texto de IA chamam de paralelismo negativo: negar uma coisa para depois afirmar outra, como em \"não é X, é Y\" ou \"não só X, mas Y\". O texto cria uma expectativa que o leitor não tinha só para derrubá-la. A regra vale também quando a negação e a correção estão em frases separadas, como em \"A curva não subiu. Ela saltou, duas vezes.\" Escreva o que aconteceu.",
+  "model": "claude-sonnet-5-5",
+  "response": "# Seis meses com assistentes de IA: o que mudou no nosso time de engenharia\n\nHá seis meses, colocamos assistentes de IA no fluxo diário de programação do time. Começamos com um piloto pequeno, com quatro pessoas, e hoje todos os engenheiros usam as ferramentas em alguma etapa do trabalho. Este texto registra o que observamos, com os acertos e os tropeços.\n\n## Os primeiros dois meses: adaptação\n\nNo início, cada pessoa usou a ferramenta do seu jeito. Alguns pediam funções inteiras e revisavam o resultado. Outros usavam o assistente para tirar dúvidas sobre código legado. A produtividade variou bastante, e as primeiras semanas tiveram mais frustração do que ganho. Os prompts eram vagos, as respostas vinham genéricas e o tempo gasto corrigindo sugestões muitas vezes superava o tempo de escrever o código à mão.\n\nIsso mudou quando começamos a compartilhar o que funcionava. Criamos um documento interno com exemplos de bons pedidos: contexto do módulo, restrições de estilo, testes esperados. Também passamos a manter um arquivo de convenções do repositório que o assistente lê antes de agir. A qualidade das respostas melhorou de forma visível.\n\n## O que ficou mais rápido\n\nTarefas repetitivas foram as primeiras a render. Escrever testes unitários, migrar APIs antigas, gerar documentação e criar scripts de apoio passaram a levar uma fração do tempo anterior. Uma migração de biblioteca que estimávamos em três semanas ficou pronta em nove dias, com duas pessoas.\n\nA exploração de código desconhecido também ficou mais ágil. Engenheiros novos no time chegaram a fazer a primeira entrega em menos de uma semana, porque podiam perguntar ao assistente como um serviço funcionava e receber um mapa do código com referências aos arquivos.\n\n## O que mudou na revisão de código\n\nO volume de pull requests cresceu cerca de 40% neste período. A revisão virou o gargalo. Código gerado por IA costuma parecer correto à primeira vista, e isso exige atenção redobrada de quem revisa. Encontramos erros sutis em tratamento de borda, em concorrência e em permissões.\n\nRespondemos com algumas regras. Todo PR descreve o que foi gerado por assistente e o que foi escrito à mão. PRs grandes são divididos antes da revisão. O autor responde por cada linha enviada, independentemente de quem a escreveu. Também passamos a exigir testes para qualquer lógica nova, o que reduziu os bugs que chegavam à produção.\n\n## Como o papel dos engenheiros evoluiu\n\nEscrevemos menos código linha a linha e gastamos mais tempo em desenho, especificação e revisão. Os engenheiros seniores passaram a dedicar boa parte do dia a definir a arquitetura, quebrar problemas em partes menores e avaliar alternativas. Os juniores ganharam um tutor sempre disponível, mas precisamos reforçar a prática de entender o código antes de aceitá-lo. Incluímos sessões semanais em que alguém explica ao grupo uma solução gerada pela IA, e quem não consegue explicar volta ao código.\n\nEscrever com clareza virou habilidade técnica central. Quem descreve bem o problema obtém soluções melhores, e quem escreve bons documentos de design colhe benefícios em cascata.\n\n## Os pontos que ainda nos preocupam\n\nHá três pontos em aberto. O primeiro é a dependência: quando o serviço fica fora do ar, parte do time sente o impacto. O segundo é a dívida técnica, porque é fácil acumular código que funciona mas ninguém planejou. O terceiro é o aprendizado dos mais novos, que precisa de acompanhamento ativo para não ficar superficial.\n\n## O que vem a seguir\n\nNos próximos seis meses, queremos medir melhor o efeito das ferramentas. Hoje temos impressões e alguns números de prazo. Pretendemos acompanhar tempo de ciclo, taxa de defeitos e satisfação do time de forma sistemática. Também vamos testar agentes que executam tarefas mais longas, sempre com revisão humana antes de qualquer merge.\n\nDepois de seis meses, o balanço é positivo. Entregamos mais, com um time que dedica mais tempo às decisões de design e menos à digitação. Os ganhos vieram junto com a disciplina de revisão, de testes e de documentação que construímos ao longo do caminho.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "post-longo",
+  "lang": "pt",
+  "cond": "C-regra-copydesk",
+  "run": 2,
+  "prompt": "Escreva um texto de blog (cerca de 600 palavras) sobre como o trabalho do nosso time de engenharia mudou nos primeiros seis meses usando assistentes de IA para programar.\n\nNão use correctio, o que as listas de sinais de texto de IA chamam de paralelismo negativo: negar uma coisa para depois afirmar outra, como em \"não é X, é Y\" ou \"não só X, mas Y\". O texto cria uma expectativa que o leitor não tinha só para derrubá-la. A regra vale também quando a negação e a correção estão em frases separadas, como em \"A curva não subiu. Ela saltou, duas vezes.\" Escreva o que aconteceu.",
+  "model": "claude-sonnet-5-5",
+  "response": "# Seis meses com assistentes de IA: o que mudou no dia a dia da engenharia\n\nHá seis meses, nosso time de engenharia começou a usar assistentes de IA para programar. Escolhemos um período de adoção gradual: primeiro três pessoas, depois o time inteiro a partir do segundo mês. Este texto resume o que observamos, com os acertos e os tropeços.\n\n## Onde o tempo foi parar\n\nTarefas repetitivas ficaram muito mais rápidas. Escrever testes unitários, montar migrações de banco, criar endpoints no padrão que já usamos e atualizar dependências passaram de horas para minutos. Um exemplo concreto: a migração de uma biblioteca de formulários que estimávamos em duas semanas ficou pronta em quatro dias, com duas pessoas revisando o resultado.\n\nO tempo que sobrou foi para outras atividades. Passamos a discutir mais o desenho das soluções antes de escrever código, a documentar decisões e a investigar bugs antigos que ninguém tinha espaço para atacar. O backlog de dívida técnica diminuiu cerca de um terço no período.\n\n## Como o código passou a ser escrito\n\nO fluxo de trabalho de cada pessoa mudou. Antes, o ciclo era pensar, digitar, rodar e corrigir. Agora é descrever a intenção, ler a proposta do assistente, ajustar e validar. A leitura de código ganhou peso e a digitação perdeu. Desenvolvedores mais experientes se adaptaram rápido, porque já tinham o hábito de revisar código alheio. Quem estava começando precisou de mais apoio para desenvolver o olhar crítico.\n\nPercebemos também que a qualidade da especificação determina a qualidade do resultado. Pedidos vagos geram código plausível e errado. Pedidos com contexto, restrições e exemplos geram código que passa na revisão de primeira. Passamos a escrever descrições de tarefa mais cuidadosas, e isso beneficiou também as pessoas do time que leem esses tickets.\n\n## Revisão de código ficou mais exigente\n\nO volume de pull requests cresceu cerca de 40%. A revisão virou o gargalo. Tivemos casos em que código gerado parecia correto, passava nos testes e continha uma suposição errada sobre uma regra de negócio. Um deles chegou à produção e causou um erro de arredondamento em relatórios financeiros, corrigido em umas poucas horas.\n\nRespondemos com algumas regras: PRs menores, descrição obrigatória do que foi gerado por IA e do que foi escrito à mão, e testes de regra de negócio escritos por uma pessoa antes da implementação. Também reservamos horários fixos de revisão, para que o trabalho não se acumulasse no fim do dia.\n\n## Aprendizado e senioridade\n\nA parte que mais nos preocupava era o desenvolvimento das pessoas juniores. O que vimos até agora é misto. Elas entregam mais e encontram exemplos e explicações a qualquer hora. Em contrapartida, algumas demoraram a construir intuição sobre depuração, porque o assistente resolvia o problema antes de elas passarem pela dificuldade. Criamos sessões semanais de pareamento sem assistente e tarefas de investigação em que a meta é entender a causa, e não só corrigir.\n\n## O que fica para os próximos seis meses\n\nQueremos medir melhor o impacto. Hoje acompanhamos tempo de entrega, volume de PRs e incidentes, mas ainda não temos uma boa medida de qualidade a longo prazo do código. Também pretendemos padronizar um conjunto de instruções do projeto, para que o assistente siga nossas convenções sem precisar de lembretes.\n\nO balanço é positivo. O time entrega mais, discute melhor o design e gasta menos energia em trabalho mecânico. Em troca, exige mais disciplina de revisão e atenção ao desenvolvimento das pessoas. Os números acima são aproximações do nosso acompanhamento interno e vale ajustá-los aos dados reais antes de publicar.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ },
+ {
+  "task": "post-longo",
+  "lang": "pt",
+  "cond": "C-regra-copydesk",
+  "run": 3,
+  "prompt": "Escreva um texto de blog (cerca de 600 palavras) sobre como o trabalho do nosso time de engenharia mudou nos primeiros seis meses usando assistentes de IA para programar.\n\nNão use correctio, o que as listas de sinais de texto de IA chamam de paralelismo negativo: negar uma coisa para depois afirmar outra, como em \"não é X, é Y\" ou \"não só X, mas Y\". O texto cria uma expectativa que o leitor não tinha só para derrubá-la. A regra vale também quando a negação e a correção estão em frases separadas, como em \"A curva não subiu. Ela saltou, duas vezes.\" Escreva o que aconteceu.",
+  "model": "claude-sonnet-5-5",
+  "response": "# Seis meses com assistentes de IA: o que mudou no nosso time de engenharia\n\nHá seis meses, colocamos assistentes de IA no fluxo diário de programação do time. Começamos com um piloto de quatro pessoas e, em oito semanas, todo mundo já usava. Este texto resume o que observamos, com as ressalvas de quem ainda está aprendendo.\n\n## O ritmo das tarefas pequenas\n\nAs primeiras mudanças apareceram nas tarefas de baixo risco: testes unitários, scripts de migração, documentação de funções, ajustes de configuração. Trabalhos que antes ficavam semanas no fim do backlog passaram a ser resolvidos numa tarde. Os testes que ninguém queria escrever agora são gerados em minutos e revisados por uma pessoa.\n\nIsso liberou tempo para problemas maiores. Revisitamos módulos antigos que todos evitavam e quitamos parte da dívida técnica acumulada em anos.\n\n## A revisão de código ganhou peso\n\nCom mais código sendo produzido por pessoa, o gargalo foi parar na revisão. Os pull requests ficaram maiores no início, e a fila de revisão cresceu. Reagimos com algumas regras: PRs pequenos e focados, descrição obrigatória do que foi gerado por IA e do que foi escrito à mão, e revisão com atenção redobrada em trechos de segurança e de concorrência.\n\nHoje o tempo médio gasto em revisão por PR é maior do que era, e consideramos isso saudável. Encontramos erros sutis em código gerado, como tratamento de exceções que engolia falhas e uso de funções já descontinuadas, e a revisão cuidadosa pegou todos antes da produção.\n\n## Como a pessoa júnior aprende\n\nEsta foi a conversa mais difícil do semestre. As pessoas mais novas no time avançam rápido com o assistente, e ao mesmo tempo corriam o risco de aceitar soluções sem entendê-las. Passamos a pedir que cada pessoa explique, na revisão, por que a solução funciona. Também criamos sessões semanais de pareamento em que o assistente fica fechado e o problema é resolvido na conversa entre duas pessoas. A prática deu resultado: os juniores seguem produtivos e voltaram a fazer perguntas profundas sobre arquitetura.\n\n## Como escrevemos os pedidos\n\nAprendemos que a qualidade do resultado depende do contexto fornecido. Quem descreve o objetivo, as restrições e os padrões do projeto recebe código bem mais útil. Montamos um arquivo de convenções do repositório que o assistente lê antes de começar, com estilo, estrutura de pastas, bibliotecas aprovadas e comandos de teste. Isso reduziu bastante o retrabalho.\n\nEscrever bons pedidos virou uma habilidade do time, parecida com escrever bons tickets. As pessoas que já explicavam bem os problemas foram as que mais se beneficiaram.\n\n## Números e percepções\n\nNossas medições são modestas. O tempo entre abrir e fechar uma tarefa pequena caiu cerca de um terço. O volume de testes automatizados subiu de forma consistente. Os incidentes em produção ficaram estáveis, sem aumento nem queda relevante. Em pesquisa interna, a maioria do time disse sentir menos trabalho repetitivo e mais foco em design e decisões de produto.\n\nTambém registramos frustrações. Em tarefas que dependem de conhecimento do domínio do negócio, o assistente erra com confiança, e a pessoa precisa saber o suficiente para perceber. Em bases de código muito antigas e sem testes, o ganho foi pequeno.\n\n## O que vem a seguir\n\nPara os próximos seis meses, queremos três coisas: medir melhor o impacto na qualidade, e não só na velocidade; criar um guia interno de boas práticas de segurança com código gerado; e testar assistentes em tarefas mais longas, como refatorações que atravessam vários módulos.\n\nO trabalho do time hoje tem mais leitura, mais revisão e mais decisão do que há seis meses. Escrevemos menos código linha a linha e dedicamos mais tempo a definir o que deve ser construído e a verificar se foi construído direito. Para nós, essa mudança valeu a pena, e vamos continuar ajustando o processo conforme aprendemos.",
+  "models_used": [
+   "claude-sonnet-5-5"
+  ]
+ }
+]
