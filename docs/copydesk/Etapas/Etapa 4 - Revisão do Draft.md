@@ -29,14 +29,14 @@ Esta parte confere se o rascunho cumpriu o que a etapa 3 pediu.
 5. O **limite** entrou depois das razões, com as ressalvas que o rigor pede? Alguma ressalva ficou mais branda no texto do que no argumento?
 6. A **opinião do autor**, quando o argumento tem, entrou depois do limite e antes do fechamento, em um bloco só dela e marcada como opinião? Alguma frase dela virou fato ("é feio" no lugar de "eu acho feio")? Há opinião no texto que o argumento não traz?
 7. O **fechamento** promete só o que o argumento promete? O texto termina nele ou, sem fechamento, na opinião do autor ou no limite, sem parágrafo de resumo?
-8. As **características** foram respeitadas? Tamanho e subtítulos conforme o tipo, opinião conforme o objetivo, pessoa do verbo conforme o tom, definições, fontes e método conforme o rigor.
+8. As **características** foram respeitadas? Tamanho conforme o campo **Tamanho** (ou a faixa do tipo, sem ele), subtítulos conforme o tipo, opinião conforme o objetivo, pessoa do verbo conforme o tom, definições, fontes e método conforme o rigor.
 9. O texto cumpre cada uma das [[Regras]]? Citar a regra quebrada e o trecho.
 10. O **"Ficou de fora"** lista tudo o que não entrou? Alguma prova mais forte do que as que entraram foi parar lá?
 11. Sobrou marca `==FALTA==` no texto?
 12. Quando o argumento traz **palavras-chave**: o termo principal está no título e na abertura? As **perguntas** têm resposta no texto? Algum termo foi repetido pelo corpo do texto só por ser palavra-chave? A descrição tem até 155 caracteres e diz o que o leitor resolve?
-13. No guia: quem segue só o caminho manual resolve o problema? É o que separa o guia útil da página que existe para levar ao produto. A resposta está nas duas primeiras frases? Todos os passos do argumento entraram, na mesma ordem, numerados e no imperativo? A imagem e o arquivo de exemplo estão no texto e existem em `_exemplo/`? Cumpre as regras para guias das [[Regras]]?
+13. No guia: quem segue só o caminho manual resolve o problema? É o que separa o guia útil da página que existe para levar ao produto. A resposta está nas duas primeiras frases? Todos os passos do argumento entraram, na mesma ordem, numerados e no imperativo? A imagem e o arquivo de exemplo estão no texto e existem em `_exemplo/`? A tabela dos caminhos vem logo depois do problema, e cada alternativa tem a sua linha? Algum caminho com passos está sem teste na tela? Alguma frase fala do argumento ou de como o teste foi feito ("os passos 3 a 6 seguem a ajuda do Google", "não gravei essa tela") em vez de falar com o leitor? Cumpre as regras para guias das [[Regras]]?
 
-O tamanho do item 8 é o do texto inteiro, com as citações em bloco, e vem do script.
+O tamanho do item 8 é o do texto inteiro, com as citações em bloco, e vem do script. Com uma faixa, texto fora dela é ponto de severidade alta. Com **Tamanho** Livre, o número nunca reprova: texto curto que resolve está certo, e a revisão só aponta até três trechos que podem sair sem o leitor perder nada (no guia, sem perder nenhum passo), quando houver.
 
 ## Parte 2: Construção do texto
 

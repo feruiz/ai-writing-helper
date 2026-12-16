@@ -40,8 +40,10 @@ No guia, o problema faz o papel do por que importa, a resposta o da afirmação,
 9. A **resposta** responde ao termo principal das **palavras-chave** em duas frases, do jeito que quem buscou entende? O argumento responde às **perguntas**, quando houver? A análise não questiona a escolha das palavras-chave, que é de quem pede.
 10. Cada passo do caminho com o produto confere com a **fonte do produto** e com o que se vê em `_exemplo/`? Abrir a imagem ou o PDF do resultado e conferir passo a passo. Passo ou promessa que o arquivo não mostra é ponto de severidade alta; `_exemplo/` vazio, também.
 11. Cada passo do caminho manual confere com a documentação da ferramenta? O passo existe na versão atual dela?
-12. O caminho manual está mostrado com honestidade? Falta um caminho que a audiência conhece e que resolve, ou algo em que um concorrente é melhor?
+12. O caminho manual está mostrado com honestidade? Falta um caminho que a audiência conhece e que resolve, ou algo em que um concorrente é melhor? Falta a tentativa mais comum de quem tem o problema, mesmo que ela falhe?
 13. O **o que não faz** traz tudo o que muda a resposta para quem buscou?
+14. Cada caminho com passos tem o teste na tela em `_exemplo/`? Caminho com passos e sem teste é ponto de severidade alta: ou ele é testado, ou vira uma frase sem passos.
+15. Cada célula da **tabela dos caminhos** tem prova, e ela bate com o que se vê em `_exemplo/`? Quando o caminho com o produto pede login ou permissão, o **o que o produto enxerga** está no argumento e confere com a fonte do produto?
 
 Liberdade para fazer outros questionamentos.
 
