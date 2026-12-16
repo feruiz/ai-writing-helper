@@ -21,6 +21,7 @@ O Copydesk escreve textos em etapas, cada uma feita por um agente novo, sem cont
 3. **Escrever o `01-Argumento`** no modelo da etapa 1, com as características no frontmatter. Cada fato vem com a fonte; o que você não sabe fica marcado com `==FALTA: ...==`. Opinião do autor só entra quando a pessoa para quem você trabalha a deu.
    - **Palavras-chave chegam prontas.** Pesquisar a busca, escolher os termos e decidir que página do site é dona de cada termo é trabalho seu, antes do argumento. O Copydesk não escolhe nem refina termos.
    - **No guia de um produto**, rode o produto antes e guarde em `_exemplo/` o arquivo de entrada, o documento gerado e uma imagem ou PDF do resultado.
+   - **No guia, todo caminho com passos é testado na tela antes da análise**, a tentativa mais comum de quem tem o problema incluída. Se você não consegue clicar (tela com login), mande o roteiro dos cliques para a pessoa junto com o argumento. Caminho sem teste entra como uma frase, sem passos.
 4. **Lançar cada etapa seguinte com um agente novo**, na ordem, sem pular. O modelo e as ferramentas de cada uma estão no bloco "Como lançar" do documento da etapa. Pare quando uma etapa reprovar e corrija como o documento manda.
 5. **Decidir o que é do autor.** Os `==DECIDIR: ...==` de redação são seus; os de produto, de estratégia ou de promessa ao leitor vão para a pessoa para quem você trabalha.
 6. **Ao terminar, ou se algo travar**, deixe uma nota em `~/vault/04-Profissional/06-Copydesk.pages/00-Inbox/` com o que funcionou, o que faltou e o conserto que você sugere.

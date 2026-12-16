@@ -39,11 +39,17 @@ O texto já sai do rascunho sem estes sinais, em qualquer idioma. Eles vêm da p
 - **Formatação:** intertítulo com maiúscula só na primeira palavra e nos nomes próprios; negrito só onde o leitor precisa achar algo; nada de lista com rótulo em negrito e dois-pontos no lugar de um parágrafo; aspas retas.
 ## Regras para guias
 
-- **O guia abre com a resposta.** As duas primeiras frases respondem ao que a pessoa buscou; o resto mostra como.
+- **O guia abre com a resposta.** As duas primeiras frases respondem ao que a pessoa buscou; o resto mostra como. A primeira frase se sustenta sozinha e fica abaixo de 30 palavras.
+- **Com dois caminhos ou mais, uma tabela compara os caminhos logo depois do problema.** Um caminho por linha, com o que você faz, o que chega e o que não chega. Quem passa o olho decide por ela.
 - **O guia fala com o leitor em segunda pessoa e dá os passos no imperativo.** "Abra a nota", "rode o comando"; em inglês, "Open the note", "run the command".
 - **O subtítulo de cada caminho diz a ferramenta e a ação**: "Exportar pelo próprio Obsidian", "Com o Pandoc".
-- **O guia diz quando foi testado**: a data e a versão das ferramentas, perto do começo.
-- **Cada passo é um item numerado com uma ação só.** Comando, código e texto para colar vão em bloco de código. Nome de menu e de botão aparece como está na tela, no idioma da versão.
+- **O guia diz quando foi testado**: a data e a versão das ferramentas, perto do começo. É o único lugar em que ele fala do teste.
+- **Testar ou cortar.** Caminho com passos foi seguido na tela. Caminho que ninguém testou aparece numa frase, sem passos, e nunca como passos seguidos de "não testei".
+- **A fonte vai no link, sem narrar de onde veio o passo.** O link fica na frase que afirma o fato. Frases como "os passos 3 a 6 seguem a ajuda do Google" ou "não gravei a tela de login" são registro do argumento e ficam fora do texto.
+- **Cada passo é um item numerado com uma ação só.** Comando, código e texto para colar vão em bloco de código, inteiros. Nome de menu e de botão aparece como está na tela, no idioma da versão. A exceção é o procedimento que a ajuda da própria ferramenta já documenta, como instalar um plugin: ele vira um item só, com o link da ajuda.
+- **Quando o produto pede login ou permissão, o guia diz o que ele enxerga.** Um bloco curto responde o que o produto vê, o que guarda e onde fica o acesso.
+- **Os limites são fáceis de passar o olho.** Um limite por parágrafo, aberto pela afirmação em negrito. A seção de limites traz só limites; as alternativas ficam na tabela e nos caminhos.
+- **O guia com caminho de produto fecha com o próximo passo**: o link para instalar ou abrir o produto e o arquivo de exemplo para baixar.
 - **O caminho manual é mostrado com honestidade.** Quando o caminho de outra ferramenta resolve, o guia diz; quando um concorrente é melhor em algo (funcionar sem internet, ter prévia, ter mais ajustes), o guia diz também. Nada de diminuir o caminho dos outros para valorizar o do produto.
 - **O guia só afirma o que o produto faz e diz o que ele não faz quando isso muda a resposta.** Cada afirmação sobre o produto confere com a fonte do produto e com o arquivo gerado, ambos citados no argumento.
 - **O guia traz a imagem real do documento gerado e o arquivo de exemplo para baixar.** Os dois saem do produto, guardados em `_exemplo/` na pasta da criação, sem montagem.

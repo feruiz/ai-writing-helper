@@ -42,19 +42,22 @@ Quando o argumento traz **palavras-chave**, o rascunho as põe em poucos lugares
 
 ### No guia
 
-- **Resposta:** abre o texto, nas duas primeiras frases. O guia não começa pelo problema: quem chegou pela busca já sabe qual é.
+- **Resposta:** abre o texto, nas duas primeiras frases. O guia não começa pelo problema: quem chegou pela busca já sabe qual é. A primeira frase se sustenta sozinha e fica abaixo de 30 palavras, porque é o trecho com mais chance de ser citado por um buscador.
 - **Problema:** vem logo depois da resposta, curto, nas palavras de quem busca.
-- **Caminhos:** cada um em uma seção com subtítulo, na ordem do argumento. O subtítulo diz a ferramenta e a ação ("Exportar pelo próprio Obsidian", "Com o Pandoc"), e não só "Caminho manual". Os passos entram todos, numerados, um por item, no imperativo. Comando, código e texto para colar vão em bloco de código.
-- **Comparação:** quando o argumento traz a tabela de comparação, ela entra inteira, com as linhas em que o concorrente é melhor.
-- **Testado em:** uma linha perto do começo diz a data do teste e as versões das ferramentas.
+- **Tabela dos caminhos:** vem logo depois do problema, inteira. O leitor compara os caminhos antes de ler qualquer um. No guia que compara produtos, ela traz as linhas em que o concorrente é melhor.
+- **Testado em:** uma linha perto do começo diz a data do teste, as versões das ferramentas e, se houver, o que não foi testado. É o único lugar em que o texto fala do teste.
+- **Causa:** quando o argumento traz, entra antes dos caminhos, numa seção curta com subtítulo próprio.
+- **Caminhos:** cada um em uma seção com subtítulo, na ordem do argumento. O subtítulo diz a ferramenta e a ação ("Copiar do modo de leitura", "Exportar pelo próprio Obsidian", "Com o Pandoc"), e não só "Caminho manual". Os passos entram todos, numerados, um por item, no imperativo. Comando, código e texto para colar vão em bloco de código, inteiros, como estão no argumento. Caminho que o argumento traz como uma frase, sem passos, continua uma frase.
 - **Exemplo:** no caminho com o produto, a imagem do documento gerado e o link para o arquivo de exemplo, os dois de `_exemplo/`.
-- **O que não faz:** entra no caminho a que se refere, logo depois dos passos, ou numa seção própria quando vale para todos os caminhos.
-- **Fechamento:** como nos outros tipos.
+- **O que o produto enxerga:** quando o argumento traz, entra logo depois dos passos do caminho com o produto, num bloco curto: um parágrafo por pergunta (o que ele vê, o que guarda, onde fica o acesso), cada um aberto pela resposta em negrito.
+- **O que não faz:** entra no caminho a que se refere, logo depois dos passos, ou numa seção própria quando vale para todos os caminhos. Um limite por parágrafo, com a afirmação na primeira frase, em negrito. A seção traz só limites: caminho ou concorrente alternativo fica na tabela e, se tiver passos, na sua própria seção.
+- **Fechamento:** no guia com caminho de produto, o texto termina com o link para instalar ou abrir o produto e o arquivo de exemplo para baixar, no tamanho de uma dica. Nos outros guias, como nos outros tipos.
 - **Título:** diz o problema com o termo principal.
 
 ## Características
 
-- **Tipo:** Redação tem de 600 a 900 palavras, sem subtítulos. Ensaio tem de 1.500 a 2.500 palavras, com subtítulos. Guia tem de 800 a 1.500 palavras, com um subtítulo por caminho, passos numerados e blocos de código.
+- **Tipo:** Redação não tem subtítulos. Ensaio tem subtítulos. Guia tem um subtítulo por caminho, passos numerados e blocos de código.
+- **Tamanho:** quem decide é o argumento. Com uma faixa, o texto fica dentro dela. Com Livre, o texto tem o tamanho que o conteúdo pede, sem enchimento e sem cortar o que o leitor precisa; o Google diz que não existe tamanho ideal de página (base em `~/vault/07-KnowledgePools/01-SEO/`, nota 22), e o que conta é a resposta logo no começo. Sem o campo, vale a faixa do tipo: redação de 600 a 900 palavras, ensaio de 1.500 a 2.500, guia Livre.
 - **Objetivo:** ao informar, o texto relata o que as provas mostram, e a opinião do autor só entra quando o argumento traz o campo, no bloco dela. Ao convencer, o texto defende a afirmação, e a opinião aparece como opinião.
 - **Tom:** Informal em primeira pessoa, Formal em terceira. O guia fala com o leitor em segunda pessoa em qualquer tom.
 - **Audiência:** o texto parte do que a audiência já sabe. Termo que ela não conhece é explicado ou trocado, conforme o rigor.
