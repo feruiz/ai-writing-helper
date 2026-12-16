@@ -1,12 +1,14 @@
 # Copydesk
 
-Regras de construção de texto do Copydesk, tiradas do piloto feito nos textos do site pessoal do autor.
+Documentos do Copydesk, o método de escrita em etapas em que cada etapa é feita por um agente novo, sem contexto.
 
-**A cópia de trabalho destes documentos fica no vault do autor, na pasta do Copydesk, e esta pasta é a cópia versionada.** Por isso os caminhos dentro dos documentos são relativos à pasta do Copydesk no vault: `docs/` corresponde a esta pasta, e `Piloto/` guarda os textos do piloto, que não estão neste repositório.
+**A cópia de trabalho destes documentos fica no vault do autor, na pasta do Copydesk, e esta pasta é a cópia versionada.** Os caminhos dentro dos documentos são relativos à pasta do Copydesk no vault: `docs/` corresponde a esta pasta, `Criações/` e `Piloto/` guardam os textos, que não estão neste repositório.
 
-- `Etapas de um texto.md`: o caminho de um texto, do argumento ao site.
-- `Regras de escrita.md`: o guia central de escrita, de que os guias de estilo herdam.
-- `Textos com dados.md`: o que vale a mais para textos baseados em dados.
-- `Argumento.md`, `Análise do argumento.md` e `Revisão de SEO.md`: como fazer cada uma dessas etapas.
+- `CLAUDE do Copydesk.md`: o `CLAUDE.md` da pasta do Copydesk no vault, com o que é, as etapas e a organização. Renomeado aqui para não virar instrução das sessões que trabalham neste repositório.
+- `Etapas/`: um documento por etapa, do argumento à distribuição.
+- `Regras/Regras.md`: as regras de escrita, que valem para toda criação.
+- `Mídias/`: as regras de cada rede social, para a etapa de distribuição.
+- `skill/SKILL.md`: a skill de usuário `copydesk`, instalada em `~/.claude/skills/copydesk/`, que outros agentes usam para pedir um texto.
+- `antigo/`: os documentos do caminho anterior, até 03/12/2026, com estilos, Humanizer e simplificação. O `scripts/build-candidates.mjs` ainda lê as regras de lá.
 
-Os guias de estilo do piloto saem de `scripts/build-candidates.mjs`, que põe a seção "As regras" de `Regras de escrita.md` no começo de cada guia.
+O script `scripts/leitura.mjs` mede a leitura dos rascunhos e das versões, em português e em inglês, para as etapas 4 e 5.

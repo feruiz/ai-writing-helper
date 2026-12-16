@@ -9,7 +9,7 @@
 //   excerpts from other writers and stay out of this repository; the default folder is
 //   referencias/trechos, relative to where the script runs (the pilot folder).
 // --rules: the central rules; the "## As regras" section goes into every guide.
-//   Default: docs/copydesk/Regras de escrita.md in this repository.
+//   Default: docs/copydesk/antigo/Regras de escrita.md in this repository.
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
@@ -26,7 +26,7 @@ if (!out) {
   console.error("Usage: node scripts/build-candidates.mjs <out dir> [ids] [--examples] [--rules=<file>] [--trechos=<dir>]");
   process.exit(2);
 }
-const rulesFile = flag("rules") ? resolve(flag("rules")) : fileURLToPath(new URL("../docs/copydesk/Regras de escrita.md", import.meta.url));
+const rulesFile = flag("rules") ? resolve(flag("rules")) : fileURLToPath(new URL("../docs/copydesk/antigo/Regras de escrita.md", import.meta.url));
 const trechosDir = resolve(flag("trechos") || "referencias/trechos");
 mkdirSync(out, { recursive: true });
 
